@@ -1,5 +1,5 @@
-import { useMemo, useState, type FormEvent } from 'react'
-import { cities, formats, inquiryEmail, inquiryMailto, type Scope } from '../data'
+import { useState, type FormEvent } from 'react'
+import { cities, formats, type Scope } from '../data'
 
 type FormState = {
   name: string
@@ -38,8 +38,8 @@ function validate(form: FormState): FormErrors {
   return errors
 }
 
-function buildMailto(form: FormState) {
-  const body = [
+function buildBriefText(form: FormState) {
+  return [
     `Name: ${form.name.trim()}`,
     `Work email: ${form.email.trim()}`,
     `Company: ${form.company.trim()}`,
@@ -48,8 +48,6 @@ function buildMailto(form: FormState) {
     '',
     form.brief.trim(),
   ].join('\n')
-
-  return `mailto:${inquiryEmail}?subject=${encodeURIComponent('Infinite Event Brief')}&body=${encodeURIComponent(body)}`
 }
 
 type InquireProps = {
@@ -65,8 +63,7 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
   )
   const [errors, setErrors] = useState<FormErrors>({})
   const [submitted, setSubmitted] = useState(false)
-
-  const preparedMailto = useMemo(() => buildMailto(form), [form])
+  const [copied, setCopied] = useState(false)
 
   function update<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((current) => ({ ...current, [key]: value }))
@@ -82,7 +79,17 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
       document.getElementById(first === 'brief' ? 'brief-notes' : first)?.focus()
       return
     }
+    setCopied(false)
     setSubmitted(true)
+  }
+
+  async function copyBrief() {
+    try {
+      await navigator.clipboard.writeText(buildBriefText(form))
+      setCopied(true)
+    } catch {
+      setCopied(false)
+    }
   }
 
   return (
@@ -96,12 +103,6 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
           <p className="mt-6 max-w-md text-base leading-7 text-soft">
             Tell us who you want in the room and what you want them to walk away with. We handle curation, programming, production, and follow-up across Asia Pacific.
           </p>
-          <p className="mt-6 text-sm text-mute">
-            Or write directly:{' '}
-            <a className="text-mint underline decoration-mint/40 underline-offset-4" href={inquiryMailto}>
-              {inquiryEmail}
-            </a>
-          </p>
         </div>
 
         <div className="border border-mint/15 bg-panel p-5 sm:p-8">
@@ -110,20 +111,24 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
               <p className="text-[0.7rem] tracking-[0.24em] text-mint">BRIEF READY</p>
               <h3 className="mt-4 font-display text-4xl text-paper">Your brief is ready to send.</h3>
               <p className="mt-4 max-w-lg text-sm leading-7 text-soft">
-                This page does not store submissions. Open the prepared email to send the brief, or write to the studio directly.
+                This page does not store submissions. Copy the prepared brief to keep it.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <a
-                  href={preparedMailto}
+                <button
+                  type="button"
                   className="inline-flex h-12 items-center justify-center bg-mint px-6 text-sm font-medium text-ink hover:bg-paper"
+                  onClick={() => {
+                    void copyBrief()
+                  }}
                 >
-                  Open email to send
-                </a>
+                  {copied ? 'Brief copied' : 'Copy brief'}
+                </button>
                 <button
                   type="button"
                   className="inline-flex h-12 items-center justify-center border border-mint/30 px-6 text-sm text-paper hover:border-mint hover:text-mint"
                   onClick={() => {
                     setSubmitted(false)
+                    setCopied(false)
                     setForm(emptyForm)
                     setErrors({})
                   }}

@@ -1,4 +1,4 @@
-import { programmes, record } from '../data'
+import { activations, programmes, record } from '../data'
 
 export function Record() {
   return (
@@ -98,6 +98,21 @@ export function Record() {
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="mt-12 border-t border-mint/15 pt-8">
+          <p className="text-[0.7rem] tracking-[0.28em] text-mute">Past managed activations at</p>
+          <ul className="mt-6 flex flex-wrap items-center gap-x-10 gap-y-7 sm:gap-x-14">
+            {activations.map((activation) => (
+              <li key={activation.id} className="flex items-center">
+                <img
+                  src={activation.logo}
+                  alt={activation.name}
+                  className={`w-auto object-contain ${activation.className}`}
+                />
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

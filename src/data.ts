@@ -262,7 +262,7 @@ export const programmes = [
     id: 'taff',
     name: 'Tokyo AI Film Festival',
     status: 'Upcoming · April 2027',
-    location: 'Tokyo, Japan. Happo-en.',
+    location: 'Tokyo, Japan.',
     type: 'Upcoming cultural showcase.',
     summary:
       'An upcoming international AI film festival and awards showcase, held during TEAMZ AI Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
@@ -318,6 +318,24 @@ export const programmes = [
   },
 ] as const
 
-export const inquiryEmail = 'nathanielacton@gmail.com'
-export const inquiryMailto =
-  'mailto:nathanielacton@gmail.com?subject=Infinite%20Event%20Brief'
+export const activations = [
+  {
+    id: 'token2049',
+    name: 'TOKEN2049',
+    logo: '/images/activations/token2049.png',
+    className: 'h-7 sm:h-8',
+  },
+  {
+    id: 'money2020',
+    name: 'Money20/20',
+    logo: '/images/activations/money2020-white.png',
+    className: 'h-12 sm:h-14',
+  },
+  {
+    id: 'sff',
+    name: 'Singapore FinTech Festival',
+    logo: '/images/activations/sff-clean.png',
+    className: 'h-12 sm:h-14',
+  },
+] as const
+
