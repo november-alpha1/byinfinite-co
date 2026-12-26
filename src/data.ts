@@ -1,0 +1,323 @@
+export const cities = [
+  'Singapore',
+  'Tokyo',
+  'Bangkok',
+  'Seoul',
+  'Hong Kong',
+  'Dubai',
+  'London',
+  'San Francisco',
+  'New York',
+  'Multi-city / Global',
+] as const
+
+const apacCities = new Set<(typeof cities)[number]>([
+  'Singapore',
+  'Tokyo',
+  'Bangkok',
+  'Seoul',
+  'Hong Kong',
+])
+
+export const pillarFields = [
+  'Who It Is For',
+  'Format',
+  'What We Run',
+  'What You Get',
+  'Typical Scale',
+] as const
+
+export const pillars = [
+  {
+    id: 'builders',
+    name: 'Builder & Hackathon Programmes',
+    summary: 'A working room for the people who build, and for the partners who need to meet them.',
+    fields: {
+      'Who It Is For':
+        'Builders, developers, and ecosystem teams, plus the partners who want a clear view of what those teams can make.',
+      Format: 'A hackathon or builder programme with a challenge brief, a build window, and a judged close.',
+      'What We Run':
+        'Challenge design, builder onboarding, judging, prize logistics, and production of the room.',
+      'What You Get':
+        'Working prototypes against your brief, and a clear read on the teams who built them.',
+      'Typical Scale':
+        '50 to 500 builders in the room, with a smaller finale when a shortlist needs a closed session.',
+    },
+  },
+  {
+    id: 'summits',
+    name: 'Executive Summits & Thought Leadership',
+    summary: 'A closed programme for senior commercial and technical leaders.',
+    fields: {
+      'Who It Is For':
+        'Founders, executives, and investors who need a hosted conversation with a clear agenda and a clear host.',
+      Format: 'An executive summit or thought leadership programme, held as a half day or a full summit day.',
+      'What We Run':
+        'Agenda design, speaker curation, guest-list control, moderation, and production.',
+      'What You Get':
+        'A structured conversation with the leaders you asked to gather, and a room that holds that standard.',
+      'Typical Scale': '20 to 150 people, sized to the seniority of the list rather than the size of the week.',
+    },
+  },
+  {
+    id: 'gatherings',
+    name: 'Curated Brand & Cultural Gatherings',
+    summary: 'A hosted room for the right people, timed to a dinner, a side event, or a cultural programme.',
+    fields: {
+      'Who It Is For':
+        'Brands and partners who need a short, deliberate list of people together during an anchor week or a cultural moment.',
+      Format: 'A curated dinner, a brand side event, or a film and culture showcase.',
+      'What We Run': 'Guest selection, venue, production, hosting, and guest flow.',
+      'What You Get':
+        'Time with the people who should meet, in a room held under your name and paced for the conversation.',
+      'Typical Scale': 'Under 20 for a closed table, and up to 150 for a side event or showcase.',
+    },
+  },
+] as const
+
+export const formats = [
+  {
+    id: 'Hackathon',
+    title: 'Hackathon',
+    line: 'A build room with a brief, a clock, and a judged close.',
+    runs: 'Challenge design, builder onboarding, judging, and prize logistics.',
+    holds: 'Working prototypes against your brief, and a clear view of the teams in the room.',
+    fields: {
+      'Who It Is For': 'Builders and developers working a challenge, and the partners reviewing what they ship.',
+      Format: 'A hackathon with a brief, a clock, and a judged close.',
+      'What We Run': 'Challenge design, builder onboarding, judging, and prize logistics.',
+      'What You Get': 'Working prototypes against your brief, and a clear view of the teams in the room.',
+      'Typical Scale': '50 to 500 builders.',
+    },
+  },
+  {
+    id: 'Executive Summit',
+    title: 'Executive Summit',
+    line: 'A closed programme for senior commercial and technical leaders.',
+    runs: 'Agenda design, speaker curation, guest-list control, and moderation.',
+    holds: 'A structured conversation with the leaders you asked to gather.',
+    fields: {
+      'Who It Is For': 'Executives, founders, and investors who need a closed senior room.',
+      Format: 'An executive summit with a set agenda and moderated sessions.',
+      'What We Run': 'Agenda design, speaker curation, guest-list control, and moderation.',
+      'What You Get': 'A structured conversation with the leaders you asked to gather.',
+      'Typical Scale': '20 to 150 people.',
+    },
+  },
+  {
+    id: 'Curated Dinner',
+    title: 'Curated Dinner',
+    line: 'A small table, paced for conversation rather than spectacle.',
+    runs: 'Guest selection, seating, hosting, and a discreet run of the evening.',
+    holds: 'Time with a deliberately short list of people who should meet.',
+    fields: {
+      'Who It Is For': 'A short list of guests who should meet, without a stage or a crowd.',
+      Format: 'A curated dinner, paced for conversation rather than spectacle.',
+      'What We Run': 'Guest selection, seating, hosting, and a discreet run of the evening.',
+      'What You Get': 'Time with a deliberately short list of people who should meet.',
+      'Typical Scale': 'Under 20 guests.',
+    },
+  },
+  {
+    id: 'Brand Side Event',
+    title: 'Brand Side Event',
+    line: 'A room timed to an anchor week in one of the APAC hubs.',
+    runs: 'Venue, production, partner handling, and guest experience.',
+    holds: 'A produced presence while the wider week is already in motion.',
+    fields: {
+      'Who It Is For': 'Partners and guests already gathered for an anchor week in one of the APAC hubs.',
+      Format: 'A brand side event, timed to the week already in motion.',
+      'What We Run': 'Venue, production, partner handling, and guest experience.',
+      'What You Get': 'A produced presence while the wider week is already underway.',
+      'Typical Scale': '50 to 150 guests.',
+    },
+  },
+  {
+    id: 'Film and Culture Showcase',
+    title: 'Film and Culture Showcase',
+    line: 'An evening or festival programme where culture carries the conversation.',
+    runs: 'Curation, venue, screening or showcase production, and guest flow.',
+    holds: 'A cultural room with a clear host, a clear audience, and a clear close.',
+    fields: {
+      'Who It Is For': 'Guests who come for the work on screen or on stage, and the hosts who want that room.',
+      Format: 'A film and culture showcase, held as an evening or a festival programme.',
+      'What We Run': 'Curation, venue, screening or showcase production, and guest flow.',
+      'What You Get': 'A cultural room with a clear host, a clear audience, and a clear close.',
+      'Typical Scale': '50 to 150 guests.',
+    },
+  },
+] as const
+
+export const audiences = [
+  'Builders and developers',
+  'Founders',
+  'Executives and investors',
+  'Ecosystem partners',
+  'A mixed senior room',
+] as const
+
+export const scales = [
+  'Under 20',
+  '20 to 50',
+  '50 to 150',
+  '150 to 500',
+  '500 and above',
+] as const
+
+export type Scope = {
+  format: (typeof formats)[number]['id']
+  city: (typeof cities)[number]
+  audience: (typeof audiences)[number]
+  scale: (typeof scales)[number]
+}
+
+export const defaultScope: Scope = {
+  format: 'Hackathon',
+  city: 'Singapore',
+  audience: 'Builders and developers',
+  scale: '50 to 150',
+}
+
+export function formatById(id: Scope['format']) {
+  return formats.find((item) => item.id === id) ?? formats[0]
+}
+
+function anchorWeekPlace(city: Scope['city']) {
+  if (apacCities.has(city)) return 'in one of the APAC hubs'
+  if (city === 'Multi-city / Global') return 'across more than one city'
+  return `in ${city}`
+}
+
+export function formatForScope(scope: Scope) {
+  const format = formatById(scope.format)
+  if (format.id !== 'Brand Side Event') return format
+
+  const place = anchorWeekPlace(scope.city)
+  return {
+    ...format,
+    line: `A room timed to an anchor week ${place}.`,
+    fields: {
+      ...format.fields,
+      'Who It Is For': `Partners and guests already gathered for an anchor week ${place}.`,
+    },
+  }
+}
+
+export function buildBrief(scope: Scope) {
+  const format = formatForScope(scope)
+  return [
+    'Infinite event brief',
+    '',
+    `Format: ${format.title}`,
+    `City: ${scope.city}`,
+    `Audience: ${scope.audience}`,
+    `Scale: ${scope.scale}`,
+    '',
+    `Who It Is For: ${format.fields['Who It Is For']}`,
+    `Format: ${format.fields.Format}`,
+    `What We Run: ${format.fields['What We Run']}`,
+    `What You Get: ${format.fields['What You Get']}`,
+    `Typical Scale: ${format.fields['Typical Scale']}`,
+    '',
+    'Notes:',
+    'Who should be in the room, and what should they walk away with?',
+  ].join('\n')
+}
+
+export const record = [
+  {
+    value: '10,000+',
+    label: 'Developers onboarded across Asia.',
+  },
+  {
+    value: '05',
+    label: 'Hubs: Singapore, Tokyo, Bangkok, Seoul, and Hong Kong.',
+  },
+  {
+    value: 'Led',
+    label: 'Founder-led senior execution, from the first brief through follow-up.',
+  },
+] as const
+
+export const programmes = [
+  {
+    id: 'teamz',
+    name: 'TEAMZ',
+    status: 'Advisory · Tokyo',
+    location: 'Tokyo, Japan. Happo-en.',
+    type: 'Flagship AI and Web3 summit. Past and ongoing advisory.',
+    summary:
+      'Working with TEAMZ in Japan on Tokyo\'s flagship Web3 and AI summit, with about 12,000 attendees across founders, investors, speakers, and global partners.',
+    metrics: [
+      { value: '12,000', label: 'Attendees' },
+      { value: 'Tokyo', label: 'Happo-en' },
+    ],
+    href: 'https://www.teamz.co.jp',
+    linkLabel: 'teamz.co.jp',
+    logo: '/images/programmes/ts27-full-dark.svg',
+    logoAlt: 'TEAMZ Summit 27',
+    surface: 'dark',
+  },
+  {
+    id: 'taff',
+    name: 'Tokyo AI Film Festival',
+    status: 'Upcoming · April 2027',
+    location: 'Tokyo, Japan. Happo-en.',
+    type: 'Upcoming cultural showcase.',
+    summary:
+      'An upcoming international AI film festival and awards showcase, held during TEAMZ AI Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
+    metrics: [
+      { value: '2027', label: 'April, Tokyo' },
+      { value: '03', label: 'Award categories' },
+    ],
+    href: 'https://luma.com/calendar/cal-iFdADKqHja2G7FG',
+    linkLabel: 'Festival calendar',
+    logo: '/images/programmes/taff-viewfinder-white.png',
+    logoAlt: 'Tokyo AI Film Festival',
+    surface: 'dark',
+  },
+  {
+    id: 'cardano',
+    name: 'Cardano Hackathon Asia',
+    status: 'Completed · APAC',
+    location: 'Bengaluru, India, and Asia Pacific.',
+    type: 'Flagship developer hackathon series. Past edition.',
+    summary:
+      'Official hackathon of India Blockchain Week, IBW 2025 edition. Over 5,000 applications, 748 shortlisted builders across 225 teams, a 30-hour Grand Finale, and a $65,000 prize pool across Cardano, AI Agents, and Privacy tracks.',
+    metrics: [
+      { value: '5,000+', label: 'Applications' },
+      { value: '748', label: 'Shortlisted builders' },
+      { value: '225', label: 'Teams' },
+      { value: '$65,000', label: 'Prize pool' },
+    ],
+    href: 'https://hack2skill.com/event/cardanoasiaibwhackathon2025',
+    linkLabel: 'Hackathon page',
+    logo: '/images/programmes/cardano-hackathon-asia-white.png',
+    logoAlt: 'Cardano Hackathon Asia',
+    surface: 'dark',
+  },
+  {
+    id: 'aco',
+    name: 'Agentic Commerce Open',
+    status: 'Upcoming · April 2027',
+    location: 'Tokyo, Japan.',
+    type: 'AI pickleball tournament.',
+    summary:
+      'A morning briefing on agentic commerce, followed by a curated pickleball tournament for founders, builders, and partners during TEAMZ AI Summit 2027 in Tokyo. Sponsored by Slash Vision Labs.',
+    metrics: [
+      { value: '2027', label: 'April, Tokyo' },
+      { value: 'TEAMZ', label: 'Summit week' },
+    ],
+    href: 'https://luma.com/zb3zk5ad',
+    linkLabel: 'Event page',
+    logo: '/images/programmes/agentic-commerce-open-cover.png',
+    logoAlt: 'Agentic Commerce Open',
+    photo: '/images/programmes/agentic-commerce-open-court.jpg',
+    photoAlt: 'Players on an indoor pickleball court',
+    surface: 'dark',
+  },
+] as const
+
+export const inquiryEmail = 'nathanielacton@gmail.com'
+export const inquiryMailto =
+  'mailto:nathanielacton@gmail.com?subject=Infinite%20Event%20Brief'
