@@ -9,7 +9,7 @@ export function Footer() {
           <p className="mt-4 text-sm text-mute">byinfinite.co</p>
         </div>
         <p className="max-w-md text-sm leading-6 text-mute md:text-right">
-          © 2026 Infinite. Operated by November Alpha Pte. Ltd. (Singapore).
+          © 2026 Infinite. Operated by November Alpha PTE. LTD. - Singapore HQ.
         </p>
       </div>
     </footer>
