@@ -8,7 +8,7 @@ export function ProofGallery() {
       <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
         <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <div>
-            <p className="text-[0.7rem] tracking-[0.28em] text-jade">FROM THE ROOM</p>
+            <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">FROM THE ROOM</p>
             <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-inktext sm:text-6xl">
               Real venues. Packed rooms. Live activations.
             </h2>
