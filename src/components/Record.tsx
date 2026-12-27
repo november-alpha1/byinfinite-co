@@ -112,14 +112,14 @@ export function Record() {
         </div>
 
         <div className="mt-12 border-t border-mint/15 pt-8">
-          <p className="text-[0.7rem] tracking-[0.28em] text-mute">Past managed activations at</p>
-          <ul className="mt-6 grid grid-cols-2 items-center gap-x-6 gap-y-6 sm:flex sm:flex-wrap sm:gap-x-10 sm:gap-y-7">
+          <p className="text-center text-[0.7rem] tracking-[0.28em] text-mute md:text-left">Past managed activations at</p>
+          <ul className="mt-6 grid grid-cols-2 gap-x-6 gap-y-7 md:flex md:flex-wrap md:items-center md:gap-x-10">
             {activations.map((activation) => (
-              <li key={activation.id} className="flex h-10 items-center sm:h-12">
+              <li key={activation.id} className="flex h-14 items-center justify-center px-2 md:h-12 md:justify-start md:px-0">
                 <img
                   src={activation.logo}
                   alt={activation.name}
-                  className={`w-auto max-w-[9.5rem] object-contain object-left ${activation.className}`}
+                  className={`w-auto object-contain opacity-90 ${activation.className}`}
                 />
               </li>
             ))}
