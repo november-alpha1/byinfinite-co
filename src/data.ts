@@ -30,123 +30,137 @@ export const pillarFields = [
 export const pillars = [
   {
     id: 'builders',
-    name: 'Builder & Hackathon Programmes',
+    name: 'Applied Hackathons',
     photo: '/images/events/workshop-loft.jpg',
     photoAlt: 'Workshop session in a sunlit waterfront loft',
-    summary: 'A working room for the people who build, and for the partners who need to meet them.',
+    summary: 'A working room for engineers and founders, built for developer adoption rather than a generic contest.',
     fields: {
       'Who It Is For':
-        'Builders, developers, and ecosystem teams, plus the partners who want a clear view of what those teams can make.',
-      Format: 'A hackathon or builder programme with a challenge brief, a build window, and a judged close.',
+        'Engineers, founders, and ecosystem teams, plus the partners who need to see what those teams can ship on a model, API, or tool.',
+      Format: 'An Applied Hackathon with a product brief, a build window, and a judged close. Developer Roadshows can carry the same brief across cities.',
       'What We Run':
         'Challenge design, builder onboarding, judging, prize logistics, and production of the room.',
       'What You Get':
-        'Working prototypes against your brief, and a clear read on the teams who built them.',
+        'Working prototypes against your brief, developer adoption signals, and a clear read on the teams who built them.',
       'Typical Scale':
         '50 to 500 builders in the room, with a smaller finale when a shortlist needs a closed session.',
     },
   },
   {
     id: 'summits',
-    name: 'Executive Summits & Thought Leadership',
+    name: 'Executive Roundtables (CIO/CTO)',
     photo: '/images/events/skyline-toast.jpg',
     photoAlt: 'Guests at a high-rise executive reception',
-    summary: 'A closed programme for senior commercial and technical leaders.',
+    summary: 'A closed CIO and CTO room for enterprise buyers, built for pipeline rather than a general summit.',
     fields: {
       'Who It Is For':
-        'Founders, executives, and investors who need a hosted conversation with a clear agenda and a clear host.',
-      Format: 'An executive summit or thought leadership programme, held as a half day or a full summit day.',
+        'Enterprise buyers, including CIO and CTO audiences, plus the founders and investors who need that conversation.',
+      Format: 'An Executive Roundtable, held as a half day or a full summit day.',
       'What We Run':
         'Agenda design, speaker curation, guest-list control, moderation, and production.',
       'What You Get':
-        'A structured conversation with the leaders you asked to gather, and a room that holds that standard.',
+        'A structured conversation with the buyers you asked to gather, and a room that can move enterprise pipeline.',
       'Typical Scale': '20 to 150 people, sized to the seniority of the list rather than the size of the week.',
     },
   },
   {
     id: 'gatherings',
-    name: 'Curated Brand & Cultural Gatherings',
-    photo: '/images/events/vaulted-mixer-crowd.jpg',
-    photoAlt: 'Packed networking reception under a vaulted ceiling',
-    summary: 'A hosted room for the right people, timed to a dinner, a side event, or a cultural programme.',
+    name: 'Model and API Launches',
+    photo: '/images/events/taff-tokyo-street-installation.jpg',
+    photoAlt: 'Glowing taff. tokyo ai film festival street installation in Tokyo at night',
+    summary: 'A launch or cultural showcase for a model, API, or product, held for partners, press, and the people who will use it.',
     fields: {
       'Who It Is For':
-        'Brands and partners who need a short, deliberate list of people together during an anchor week or a cultural moment.',
-      Format: 'A curated dinner, a brand side event, or a film and culture showcase.',
-      'What We Run': 'Guest selection, venue, production, hosting, and guest flow.',
+        'Model labs, cloud and infrastructure companies, developer-tool startups, and the partners who need a clear regional launch.',
+      Format: 'A Model and API Launch, a flagship summit activation, or a Cultural Showcase.',
+      'What We Run': 'Guest selection, venue, production, partner handling, screening or demo flow, and follow-up.',
       'What You Get':
-        'Time with the people who should meet, in a room held under your name and paced for the conversation.',
-      'Typical Scale': 'Under 20 for a closed table, and up to 150 for a side event or showcase.',
+        'A produced launch room under your name, with developer, buyer, and partner audiences in Asia Pacific.',
+      'Typical Scale': 'Under 20 for a closed table, and up to 150 for a launch or showcase. Flagship summit activations can sit inside a larger week.',
     },
   },
 ] as const
 
 export const formats = [
   {
-    id: 'Hackathon',
-    title: 'Hackathon',
-    line: 'A build room with a brief, a clock, and a judged close.',
+    id: 'Applied Hackathon',
+    title: 'Applied Hackathon',
+    line: 'A build room with a product brief, a clock, and a judged close.',
     runs: 'Challenge design, builder onboarding, judging, and prize logistics.',
-    holds: 'Working prototypes against your brief, and a clear view of the teams in the room.',
+    holds: 'Working prototypes against your brief, and developer adoption signals from the teams in the room.',
     fields: {
-      'Who It Is For': 'Builders and developers working a challenge, and the partners reviewing what they ship.',
-      Format: 'A hackathon with a brief, a clock, and a judged close.',
+      'Who It Is For': 'Engineers and founders working a challenge, and the partners reviewing what they ship.',
+      Format: 'An Applied Hackathon with a brief, a clock, and a judged close.',
       'What We Run': 'Challenge design, builder onboarding, judging, and prize logistics.',
-      'What You Get': 'Working prototypes against your brief, and a clear view of the teams in the room.',
+      'What You Get': 'Working prototypes against your brief, and a clear view of developer adoption in the room.',
       'Typical Scale': '50 to 500 builders.',
     },
   },
   {
-    id: 'Executive Summit',
-    title: 'Executive Summit',
-    line: 'A closed programme for senior commercial and technical leaders.',
-    runs: 'Agenda design, speaker curation, guest-list control, and moderation.',
-    holds: 'A structured conversation with the leaders you asked to gather.',
+    id: 'Model & API Launch',
+    title: 'Model & API Launch',
+    line: 'A launch showcase for a model, API, or product.',
+    runs: 'Agenda design, demo flow, guest-list control, partner handling, and production.',
+    holds: 'A produced launch room for developers, buyers, and regional partners.',
     fields: {
-      'Who It Is For': 'Executives, founders, and investors who need a closed senior room.',
-      Format: 'An executive summit with a set agenda and moderated sessions.',
+      'Who It Is For': 'Model labs, cloud and infrastructure companies, and developer-tool startups launching in Asia Pacific.',
+      Format: 'A Model and API Launch with a clear host, demo, and close.',
+      'What We Run': 'Agenda design, demo flow, guest-list control, partner handling, and production.',
+      'What You Get': 'A launch room that puts the product in front of builders, buyers, and partners.',
+      'Typical Scale': '50 to 150 guests.',
+    },
+  },
+  {
+    id: 'Executive Roundtable',
+    title: 'Executive Roundtable',
+    line: 'A closed CIO and CTO programme for enterprise buyers.',
+    runs: 'Agenda design, speaker curation, guest-list control, and moderation.',
+    holds: 'A structured conversation that can move enterprise pipeline.',
+    fields: {
+      'Who It Is For': 'Enterprise buyers, including CIO and CTO audiences, who need a closed senior room.',
+      Format: 'An Executive Roundtable with a set agenda and moderated sessions.',
       'What We Run': 'Agenda design, speaker curation, guest-list control, and moderation.',
-      'What You Get': 'A structured conversation with the leaders you asked to gather.',
+      'What You Get': 'A structured conversation with the buyers you asked to gather.',
       'Typical Scale': '20 to 150 people.',
     },
   },
   {
-    id: 'Curated Dinner',
-    title: 'Curated Dinner',
-    line: 'A small table, paced for conversation rather than spectacle.',
-    runs: 'Guest selection, seating, hosting, and a discreet run of the evening.',
-    holds: 'Time with a deliberately short list of people who should meet.',
-    fields: {
-      'Who It Is For': 'A short list of guests who should meet, without a stage or a crowd.',
-      Format: 'A curated dinner, paced for conversation rather than spectacle.',
-      'What We Run': 'Guest selection, seating, hosting, and a discreet run of the evening.',
-      'What You Get': 'Time with a deliberately short list of people who should meet.',
-      'Typical Scale': 'Under 20 guests.',
-    },
-  },
-  {
-    id: 'Brand Side Event',
-    title: 'Brand Side Event',
+    id: 'Flagship Summit / Conference Activation',
+    title: 'Flagship Summit / Conference Activation',
     line: 'A room timed to an anchor week in one of the APAC hubs.',
     runs: 'Venue, production, partner handling, and guest experience.',
     holds: 'A produced presence while the wider week is already in motion.',
     fields: {
       'Who It Is For': 'Partners and guests already gathered for an anchor week in one of the APAC hubs.',
-      Format: 'A brand side event, timed to the week already in motion.',
+      Format: 'A flagship summit or conference activation, timed to the week already in motion.',
       'What We Run': 'Venue, production, partner handling, and guest experience.',
-      'What You Get': 'A produced presence while the wider week is already underway.',
+      'What You Get': 'A produced presence that supports developer adoption and regional partner ecosystems.',
       'Typical Scale': '50 to 150 guests.',
     },
   },
   {
-    id: 'Film and Culture Showcase',
-    title: 'Film and Culture Showcase',
-    line: 'An evening or festival programme where culture carries the conversation.',
+    id: 'Developer Roadshow',
+    title: 'Developer Roadshow',
+    line: 'A multi-city builder programme across Asia Pacific.',
+    runs: 'City sequencing, builder onboarding, partner handling, and production.',
+    holds: 'Repeated developer adoption rooms across the APAC hubs.',
+    fields: {
+      'Who It Is For': 'Engineers and founders in more than one city, and the partners supporting that roadshow.',
+      Format: 'An APAC Developer Roadshow with a shared brief and a local room in each city.',
+      'What We Run': 'City sequencing, builder onboarding, partner handling, and production.',
+      'What You Get': 'Developer adoption across more than one APAC hub, with a consistent brief.',
+      'Typical Scale': '50 to 150 builders in each city.',
+    },
+  },
+  {
+    id: 'Cultural Showcase',
+    title: 'Cultural Showcase',
+    line: 'An evening or festival programme where creative work carries the conversation.',
     runs: 'Curation, venue, screening or showcase production, and guest flow.',
     holds: 'A cultural room with a clear host, a clear audience, and a clear close.',
     fields: {
-      'Who It Is For': 'Guests who come for the work on screen or on stage, and the hosts who want that room.',
-      Format: 'A film and culture showcase, held as an evening or a festival programme.',
+      'Who It Is For': 'Creators and filmmakers, and the hosts who want that room.',
+      Format: 'A Cultural Showcase, held as an evening or a festival programme.',
       'What We Run': 'Curation, venue, screening or showcase production, and guest flow.',
       'What You Get': 'A cultural room with a clear host, a clear audience, and a clear close.',
       'Typical Scale': '50 to 150 guests.',
@@ -155,11 +169,11 @@ export const formats = [
 ] as const
 
 export const audiences = [
-  'Builders and developers',
-  'Founders',
-  'Executives and investors',
-  'Ecosystem partners',
-  'A mixed senior room',
+  'Engineers & Founders',
+  'Enterprise Buyers',
+  'Investors & VCs',
+  'Cloud & Ecosystem Partners',
+  'Creators & Filmmakers',
 ] as const
 
 export const scales = [
@@ -178,9 +192,9 @@ export type Scope = {
 }
 
 export const defaultScope: Scope = {
-  format: 'Hackathon',
+  format: 'Applied Hackathon',
   city: 'Singapore',
-  audience: 'Builders and developers',
+  audience: 'Engineers & Founders',
   scale: '50 to 150',
 }
 
@@ -196,7 +210,7 @@ function anchorWeekPlace(city: Scope['city']) {
 
 export function formatForScope(scope: Scope) {
   const format = formatById(scope.format)
-  if (format.id !== 'Brand Side Event') return format
+  if (format.id !== 'Flagship Summit / Conference Activation') return format
 
   const place = anchorWeekPlace(scope.city)
   return {
@@ -248,15 +262,15 @@ export const record = [
 export const programmes = [
   {
     id: 'teamz',
-    name: 'TEAMZ',
+    name: 'TEAMZ Summit',
     status: 'Advisory · Tokyo',
-    location: 'Tokyo, Japan. Happo-en.',
-    type: 'Flagship AI and Web3 summit. Past and ongoing advisory.',
+    location: 'Tokyo, Japan.',
+    type: 'Flagship summit. Past and ongoing advisory.',
     summary:
-      'Working with TEAMZ in Japan on Tokyo\'s flagship Web3 and AI summit, with about 12,000 attendees across founders, investors, speakers, and global partners.',
+      'Working with TEAMZ in Japan on Tokyo\'s flagship summit, with about 12,000 attendees across founders, investors, speakers, and global partners.',
     metrics: [
       { value: '12,000', label: 'Attendees' },
-      { value: 'Tokyo', label: 'Happo-en' },
+      { value: 'Tokyo', label: 'Host city' },
     ],
     href: 'https://www.teamz.co.jp',
     linkLabel: 'teamz.co.jp',
@@ -272,7 +286,7 @@ export const programmes = [
     location: 'Tokyo, Japan.',
     type: 'Upcoming cultural showcase.',
     summary:
-      'An upcoming international AI film festival and awards showcase, held during TEAMZ AI Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
+      'An upcoming international film festival and awards showcase, held during TEAMZ Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
     metrics: [
       { value: '2027', label: 'April, Tokyo' },
       { value: '03', label: 'Award categories' },
@@ -288,13 +302,35 @@ export const programmes = [
     surface: 'dark',
   },
   {
+    id: 'aco',
+    name: 'Agentic Commerce Open',
+    status: 'Upcoming · April 2027',
+    location: 'Tokyo, Japan.',
+    type: 'Pickleball tournament.',
+    summary:
+      'A morning briefing on agentic commerce, followed by a curated pickleball tournament for founders, builders, and partners during TEAMZ Summit 2027 in Tokyo. Sponsored by Slash Vision Labs.',
+    metrics: [
+      { value: '2027', label: 'April, Tokyo' },
+      { value: 'TEAMZ', label: 'Summit week' },
+    ],
+    href: 'https://luma.com/zb3zk5ad',
+    linkLabel: 'Event page',
+    logo: '/images/programmes/agentic-commerce-open-cover.png',
+    logoAlt: 'Agentic Commerce Open',
+    media: 'image',
+    photo: '/images/programmes/agentic-commerce-open-court.jpg',
+    photoAlt: 'Players on an indoor pickleball court',
+    photoClass: 'object-cover object-[68%_42%]',
+    surface: 'dark',
+  },
+  {
     id: 'cardano',
     name: 'Cardano Hackathon Asia',
     status: 'Completed · APAC',
     location: 'Bengaluru, India, and Asia Pacific.',
-    type: 'Flagship developer hackathon series. Past edition.',
+    type: 'Large-scale developer hackathon. Past edition.',
     summary:
-      'Official hackathon of India Blockchain Week, IBW 2025 edition. Over 5,000 applications, 748 shortlisted builders across 225 teams, a 30-hour Grand Finale, and a $65,000 prize pool across Cardano, AI Agents, and Privacy tracks.',
+      'A completed developer hackathon across Asia, with onboarding and Grand Finale execution for a large builder field. IBW 2025 edition: over 5,000 applications, 748 shortlisted builders across 225 teams, a 30-hour Grand Finale, and a $65,000 prize pool across Cardano, AI Agents, and Privacy tracks.',
     metrics: [
       { value: '5,000+', label: 'Applications' },
       { value: '748', label: 'Shortlisted builders' },
@@ -311,31 +347,14 @@ export const programmes = [
     photoClass: 'object-cover object-center',
     surface: 'dark',
   },
-  {
-    id: 'aco',
-    name: 'Agentic Commerce Open',
-    status: 'Upcoming · April 2027',
-    location: 'Tokyo, Japan.',
-    type: 'AI pickleball tournament.',
-    summary:
-      'A morning briefing on agentic commerce, followed by a curated pickleball tournament for founders, builders, and partners during TEAMZ AI Summit 2027 in Tokyo. Sponsored by Slash Vision Labs.',
-    metrics: [
-      { value: '2027', label: 'April, Tokyo' },
-      { value: 'TEAMZ', label: 'Summit week' },
-    ],
-    href: 'https://luma.com/zb3zk5ad',
-    linkLabel: 'Event page',
-    logo: '/images/programmes/agentic-commerce-open-cover.png',
-    logoAlt: 'Agentic Commerce Open',
-    media: 'image',
-    photo: '/images/programmes/agentic-commerce-open-court.jpg',
-    photoAlt: 'Players on an indoor pickleball court',
-    photoClass: 'object-cover object-[68%_42%]',
-    surface: 'dark',
-  },
 ] as const
 
 export const proofPhotos = [
+  {
+    src: '/images/events/taff-tokyo-street-installation.jpg',
+    alt: 'Glowing taff. tokyo ai film festival street installation in Tokyo at night',
+    caption: 'Tokyo AI Film Festival street installation in Tokyo.',
+  },
   {
     src: '/images/events/workshop-loft.jpg',
     alt: 'Workshop session in a sunlit waterfront loft',

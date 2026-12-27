@@ -14,7 +14,7 @@ export function ProofGallery() {
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-7 text-secondary">
-            Photographs from rooms Infinite has produced: workshop sessions, receptions, rooftop venues, and on-site partner activations.
+            Photographs from rooms Infinite has produced: festival branding, workshop sessions, receptions, rooftop venues, and on-site partner activations.
           </p>
         </div>
 
@@ -40,7 +40,7 @@ export function ProofGallery() {
           {rest.slice(2).map((photo) => (
             <figure
               key={photo.src}
-              className="overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:col-span-1 lg:col-span-3"
+              className="overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:col-span-1 lg:col-span-4"
             >
               <img src={photo.src} alt={photo.alt} className="aspect-[4/3] w-full object-cover" />
               <figcaption className="px-4 py-3 text-sm text-secondary">{photo.caption}</figcaption>

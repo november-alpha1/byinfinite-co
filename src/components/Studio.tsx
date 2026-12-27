@@ -5,22 +5,25 @@ export function Studio() {
         <div>
           <p className="text-[0.7rem] tracking-[0.28em] text-jade">STUDIO</p>
           <p className="mt-6 max-w-xs text-sm leading-6 text-secondary">
-            White-label production for AI, Web3, cloud, and enterprise ecosystems across Asia Pacific.
+            Programmes for model labs, cloud and infrastructure companies, developer-tool startups, and enterprise teams across Asia Pacific.
           </p>
         </div>
         <div>
           <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.03em] text-inktext sm:text-6xl lg:text-7xl">
             Your name on the door. Our work in the room.
           </h2>
+          <p className="mt-6 max-w-2xl text-sm leading-7 text-secondary">
+            Infinite runs Applied Hackathons, Model and API Launches, Executive Roundtables for CIO and CTO audiences, and Developer Roadshows. The work is built for developer adoption, enterprise pipeline, and regional partner ecosystems across Asia Pacific.
+          </p>
           <div className="mt-10 grid gap-8 border-t border-line pt-8 sm:grid-cols-3">
             <p className="text-sm leading-6 text-secondary">
-              We start with the audience. Who is invited, why they come, and what they should leave with.
+              Developer adoption. Builders work the product in the room, and leave with a clear next step on the model, API, or tool.
             </p>
             <p className="text-sm leading-6 text-secondary">
-              Then the programme. The format, the hosts, the hours, and the conversations that justify the gathering.
+              Enterprise pipeline. CIO and CTO roundtables put the right buyers in a closed conversation with a clear agenda.
             </p>
             <p className="text-sm leading-6 text-secondary">
-              Then production. Venue, partners, guest flow, and the follow-up after the room clears.
+              Regional partner ecosystems. Roadshows and launch rooms connect cloud, infrastructure, and local partners across Asia Pacific.
             </p>
           </div>
         </div>
