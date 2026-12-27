@@ -8,7 +8,7 @@ export function Record() {
         <div>
           <p className="font-sans text-[0.7rem] tracking-[0.28em] text-mint">SELECTED PROGRAMMES / TRACK RECORD</p>
           <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
-            Four programmes. Named, and linked.
+            We work with the world's leading technology companies
           </h2>
         </div>
 

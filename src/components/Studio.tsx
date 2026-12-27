@@ -1,7 +1,7 @@
 export function Studio() {
   return (
     <section id="studio" className="border-t border-line bg-cream">
-      <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="mx-auto grid max-w-[1120px] gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,0.38fr)_minmax(0,0.62fr)] lg:gap-10 lg:py-20">
         <div>
           <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">STUDIO</p>
           <p className="mt-6 max-w-xs font-sans text-sm leading-6 text-secondary">
