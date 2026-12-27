@@ -37,7 +37,7 @@ function HeroCopy() {
       <p className="font-sans text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
         SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG · LONDON
       </p>
-      <h1 className="mt-4 font-display text-[2.35rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.4rem]">
+      <h1 className="mt-4 max-w-[18ch] text-balance font-display text-[2.15rem] leading-[1.08] font-semibold tracking-[-0.03em] text-paper sm:max-w-none sm:text-[3.35rem] sm:leading-[1.06] lg:text-[4.75rem] lg:leading-[1.04]">
         Custom events, produced for the room you actually need.
       </h1>
       <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">

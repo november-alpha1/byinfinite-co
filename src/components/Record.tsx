@@ -7,7 +7,7 @@ export function Record() {
       <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
         <div>
           <p className="font-sans text-[0.7rem] tracking-[0.28em] text-mint">SELECTED PROGRAMMES / TRACK RECORD</p>
-          <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
+          <h2 className="mt-4 text-balance font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-paper sm:text-6xl sm:leading-[1.06]">
             We work with the world's leading technology companies
           </h2>
         </div>
@@ -15,7 +15,7 @@ export function Record() {
         <div className="mt-12 grid gap-px border border-mint/15 bg-mint/15 sm:grid-cols-3">
           {record.map((item) => (
             <article key={item.value} className="bg-ink px-5 py-6 sm:px-6">
-              <p className="font-display text-4xl tracking-[-0.04em] text-mint sm:text-5xl">{item.value}</p>
+              <p className="font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-mint sm:text-5xl">{item.value}</p>
               <p className="mt-3 text-sm leading-6 text-soft">{item.label}</p>
             </article>
           ))}
@@ -58,7 +58,7 @@ export function Record() {
                   </span>
                   <span className="text-xs tracking-[0.16em] text-mute">0{index + 1}</span>
                 </div>
-                <h3 className="mt-4 font-display text-3xl leading-none tracking-[-0.03em] text-paper sm:text-4xl">
+                <h3 className="mt-4 font-display text-3xl leading-[1.08] font-semibold tracking-[-0.03em] text-paper sm:text-4xl sm:leading-[1.06]">
                   {programme.name}
                 </h3>
                 <p className="mt-3 text-sm text-mute">
@@ -70,7 +70,7 @@ export function Record() {
                   {programme.metrics.map((metric) => (
                     <div key={metric.label}>
                       <dt className="text-[0.68rem] tracking-[0.14em] text-mute uppercase">{metric.label}</dt>
-                      <dd className="mt-1 font-display text-3xl tracking-[-0.03em] text-paper">{metric.value}</dd>
+                      <dd className="mt-1 font-display text-3xl leading-[1.08] font-semibold tracking-[-0.03em] text-paper">{metric.value}</dd>
                     </div>
                   ))}
                 </dl>
