@@ -126,6 +126,21 @@ select {
   transform: translateX(20px);
 }
 
+.proof-swap span {
+  animation: proof-swap 0.35s ease;
+}
+
+@keyframes proof-swap {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .proof-dot::after {
   content: "";
   position: absolute;
