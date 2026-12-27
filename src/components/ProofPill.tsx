@@ -29,7 +29,7 @@ export function ProofPill() {
   }, [])
 
   return (
-    <div className="proof-pill group mb-5 inline-flex max-w-full items-center gap-3 rounded-full border border-white/15 bg-ink/45 py-1.5 pr-4 pl-1.5 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60">
+    <div className="proof-pill group mb-5 inline-flex max-w-full flex-wrap items-center gap-3 rounded-full border border-white/15 bg-ink/45 py-1.5 pr-4 pl-1.5 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60 sm:flex-nowrap">
       <div className="flex items-center pl-1" aria-hidden="true">
         {thumbs.map((thumb, thumbIndex) => (
           <span
@@ -44,7 +44,7 @@ export function ProofPill() {
 
       <div className="flex min-w-0 items-center gap-2.5">
         <span className="proof-dot relative inline-flex h-2 w-2 shrink-0 rounded-full bg-[#4BF5D0]" />
-        <p className="truncate text-[0.72rem] tracking-[0.04em] text-paper sm:text-[0.78rem]" aria-live="polite">
+        <p className="text-[0.72rem] leading-5 tracking-[0.04em] text-paper sm:truncate sm:text-[0.78rem]" aria-live="polite">
           {proofs[index]}
         </p>
       </div>

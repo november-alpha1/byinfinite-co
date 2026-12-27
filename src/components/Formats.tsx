@@ -8,7 +8,7 @@ export function Formats() {
           <div>
             <p className="text-[0.7rem] tracking-[0.28em] text-jade">PROGRAMME PILLARS</p>
             <h2 className="mt-4 max-w-3xl font-display text-4xl leading-[0.95] tracking-[-0.03em] text-inktext sm:text-6xl">
-              Four formats. The brief, in five fields.
+              Three pillars. The brief, in five fields.
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-7 text-secondary">

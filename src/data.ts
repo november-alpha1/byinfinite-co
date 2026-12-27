@@ -66,8 +66,8 @@ export const pillars = [
   {
     id: 'gatherings',
     name: 'Model and API Launches',
-    photo: '/images/events/taff-tokyo-street-installation.jpg',
-    photoAlt: 'Glowing taff. tokyo ai film festival street installation in Tokyo at night',
+    photo: '/images/events/vaulted-mixer-crowd.jpg',
+    photoAlt: 'Packed networking reception under a vaulted ceiling',
     summary: 'A launch or cultural showcase for a model, API, or product, held for partners, press, and the people who will use it.',
     fields: {
       'Who It Is For':

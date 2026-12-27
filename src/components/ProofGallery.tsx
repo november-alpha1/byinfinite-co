@@ -23,7 +23,7 @@ export function ProofGallery() {
             <img
               src={featured.src}
               alt={featured.alt}
-              className="aspect-[16/10] h-full w-full object-cover"
+              className="aspect-[16/10] h-full w-full object-cover object-left"
             />
             <figcaption className="px-4 py-3 text-sm text-secondary">{featured.caption}</figcaption>
           </figure>
@@ -37,10 +37,12 @@ export function ProofGallery() {
             ))}
           </div>
 
-          {rest.slice(2).map((photo) => (
+          {rest.slice(2).map((photo, index) => (
             <figure
               key={photo.src}
-              className="overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:col-span-1 lg:col-span-4"
+              className={`overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] ${
+                index >= 3 ? 'lg:col-span-6' : 'lg:col-span-4'
+              }`}
             >
               <img src={photo.src} alt={photo.alt} className="aspect-[4/3] w-full object-cover" />
               <figcaption className="px-4 py-3 text-sm text-secondary">{photo.caption}</figcaption>
