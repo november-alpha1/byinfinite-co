@@ -1,12 +1,10 @@
 import { useState, type FormEvent } from 'react'
-import { cities, formats, type Scope } from '../data'
+import { type Scope } from '../data'
 
 type FormState = {
   name: string
   email: string
   company: string
-  city: string
-  format: string
   brief: string
 }
 
@@ -16,8 +14,6 @@ const emptyForm: FormState = {
   name: '',
   email: '',
   company: '',
-  city: '',
-  format: '',
   brief: '',
 }
 
@@ -31,8 +27,6 @@ function validate(form: FormState): FormErrors {
   if (!form.email.trim()) errors.email = 'Please enter a work email.'
   else if (!isEmail(form.email.trim())) errors.email = 'Please enter a valid work email.'
   if (!form.company.trim()) errors.company = 'Please enter your company.'
-  if (!form.city) errors.city = 'Please choose a city.'
-  if (!form.format) errors.format = 'Please choose a format.'
   if (!form.brief.trim()) errors.brief = 'Please add a short brief.'
   else if (form.brief.trim().length < 20) errors.brief = 'Please add a little more detail, at least 20 characters.'
   return errors
@@ -43,8 +37,6 @@ function buildBriefText(form: FormState) {
     `Name: ${form.name.trim()}`,
     `Work email: ${form.email.trim()}`,
     `Company: ${form.company.trim()}`,
-    `City: ${form.city}`,
-    `Format: ${form.format}`,
     '',
     form.brief.trim(),
   ].join('\n')
@@ -55,11 +47,9 @@ type InquireProps = {
   carriedBrief: string
 }
 
-export function Inquire({ scope, carriedBrief }: InquireProps) {
+export function Inquire({ carriedBrief }: InquireProps) {
   const [form, setForm] = useState<FormState>(() =>
-    carriedBrief
-      ? { ...emptyForm, city: scope.city, format: scope.format, brief: carriedBrief }
-      : emptyForm,
+    carriedBrief ? { ...emptyForm, brief: carriedBrief } : emptyForm,
   )
   const [errors, setErrors] = useState<FormErrors>({})
   const [submitted, setSubmitted] = useState(false)
@@ -142,17 +132,6 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
               <Field id="name" label="Name" value={form.name} error={errors.name} autoComplete="name" onChange={(value) => update('name', value)} />
               <Field id="email" label="Work email" type="email" value={form.email} error={errors.email} autoComplete="email" onChange={(value) => update('email', value)} />
               <Field id="company" label="Company" value={form.company} error={errors.company} autoComplete="organization" onChange={(value) => update('company', value)} />
-              <div className="grid gap-5 sm:grid-cols-2">
-                <SelectField id="city" label="City" value={form.city} error={errors.city} options={cities} onChange={(value) => update('city', value)} />
-                <SelectField
-                  id="format"
-                  label="Format"
-                  value={form.format}
-                  error={errors.format}
-                  options={formats.map((item) => item.id)}
-                  onChange={(value) => update('format', value)}
-                />
-              </div>
               <div>
                 <label htmlFor="brief-notes" className="block text-sm text-secondary">
                   Brief and audience notes
@@ -220,42 +199,3 @@ function Field({ id, label, value, error, type = 'text', autoComplete, onChange 
   )
 }
 
-type SelectFieldProps = {
-  id: keyof FormState
-  label: string
-  value: string
-  error?: string
-  options: readonly string[]
-  onChange: (value: string) => void
-}
-
-function SelectField({ id, label, value, error, options, onChange }: SelectFieldProps) {
-  return (
-    <div>
-      <label htmlFor={id} className="block text-sm text-secondary">
-        {label}
-      </label>
-      <select
-        id={id}
-        name={id}
-        value={value}
-        onChange={(event) => onChange(event.target.value)}
-        aria-invalid={Boolean(error)}
-        aria-describedby={error ? `${id}-error` : undefined}
-        className="mt-2 h-12 w-full border border-line bg-cream px-4 text-sm text-inktext outline-none focus:border-jade"
-      >
-        <option value="">Select</option>
-        {options.map((option) => (
-          <option key={option} value={option}>
-            {option}
-          </option>
-        ))}
-      </select>
-      {error ? (
-        <p id={`${id}-error`} className="mt-2 text-sm text-[#9f3d32]">
-          {error}
-        </p>
-      ) : null}
-    </div>
-  )
-}

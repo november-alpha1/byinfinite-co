@@ -1,12 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const thumbs = [
-  { src: '/images/events/skyline-toast.jpg', alt: 'High-rise executive reception' },
-  { src: '/images/events/vaulted-mixer-crowd.jpg', alt: 'Packed networking reception' },
-  { src: '/images/events/exec-dinner-crowd.jpg', alt: 'Evening executive dinner' },
-  { src: '/images/events/workshop-loft.jpg', alt: 'Waterfront loft workshop' },
-  { src: '/images/events/activation-checkin.jpg', alt: 'On-site partner check-in' },
-] as const
+const badges = ['SG', 'TYO', 'BKK', 'SEL', 'HKG'] as const
 
 const proofs = [
   '10,000+ builders & founders onboarded',
@@ -31,13 +25,13 @@ export function ProofPill() {
   return (
     <div className="proof-pill group mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-ink/45 py-1.5 pr-3 pl-1.5 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60 sm:gap-3 sm:pr-4">
       <div className="flex items-center pl-1" aria-hidden="true">
-        {thumbs.map((thumb, thumbIndex) => (
+        {badges.map((badge, badgeIndex) => (
           <span
-            key={thumb.src}
-            className="proof-thumb relative -ml-2 first:ml-0 inline-flex h-7 w-7 overflow-hidden rounded-full border border-ink ring-1 ring-white/25 transition-transform duration-300 ease-out sm:h-8 sm:w-8"
-            style={{ zIndex: thumbs.length - thumbIndex }}
+            key={badge}
+            className="proof-thumb relative -ml-2 first:ml-0 inline-flex h-7 w-7 items-center justify-center rounded-full border border-ink bg-panel text-[0.52rem] tracking-[0.08em] text-mint ring-1 ring-white/25 transition-transform duration-300 ease-out sm:h-8 sm:w-8 sm:text-[0.58rem]"
+            style={{ zIndex: badges.length - badgeIndex }}
           >
-            <img src={thumb.src} alt="" className="h-full w-full object-cover" />
+            {badge}
           </span>
         ))}
       </div>

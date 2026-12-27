@@ -12,7 +12,7 @@ export function Formats() {
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-7 text-secondary">
-            Applied Hackathons, Model and API Launches, Executive Roundtables for CIO and CTO audiences, and Developer Roadshows. Each pillar sets out who the room is for, what Infinite runs, and the adoption or pipeline outcome.
+            Each pillar sets out who the room is for, how it is held, what Infinite runs, what you leave with, and the scale that usually fits.
           </p>
         </div>
 

@@ -4,9 +4,19 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink">
       <div className="relative min-h-[100svh]">
-        <HeroImage className="absolute inset-0 h-full w-full object-cover object-[center_42%]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,14,17,0.58)_0%,rgba(11,14,17,0.22)_36%,rgba(11,14,17,0.62)_70%,#0b0e11_100%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,14,17,0.55)_0%,rgba(11,14,17,0.18)_52%,rgba(11,14,17,0.08)_100%)]" />
+        <HeroImage className="absolute inset-0 h-full w-full object-cover object-[center_38%]" />
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+          <img
+            src="/images/logo-mint.png"
+            alt=""
+            className="w-[78%] max-w-5xl opacity-[0.16] mix-blend-screen sm:w-[62%]"
+            width={1752}
+            height={324}
+          />
+        </div>
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(11,14,17,0.18)_0%,rgba(11,14,17,0.55)_62%,rgba(11,14,17,0.88)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,14,17,0.62)_0%,rgba(11,14,17,0.28)_38%,rgba(11,14,17,0.7)_72%,#0b0e11_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,14,17,0.58)_0%,rgba(11,14,17,0.2)_52%,rgba(11,14,17,0.12)_100%)]" />
         <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
           <HeroCopy />
         </div>
@@ -18,11 +28,11 @@ export function Hero() {
 function HeroImage({ className }: { className: string }) {
   return (
     <img
-      src="/images/events/exec-dinner-crowd.jpg"
-      alt="Guests at a packed evening executive dinner"
+      src="/images/events/vaulted-mixer-crowd.jpg"
+      alt="Packed networking reception under a vaulted ceiling"
       className={className}
-      width={1920}
-      height={1279}
+      width={1200}
+      height={800}
     />
   )
 }

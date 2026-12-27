@@ -13,7 +13,7 @@ export function Record() {
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-7 text-soft">
-            Flagship summit work in Tokyo, two upcoming rooms in April 2027, and a completed developer hackathon across Asia.
+            Advisory work in Tokyo, two upcoming rooms in April 2027, and a completed developer hackathon across Asia Pacific.
           </p>
         </div>
 

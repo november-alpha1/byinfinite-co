@@ -37,7 +37,7 @@ export function Nav() {
         }`}
       >
         <a href="#top" className="flex items-center" aria-label="Infinite home">
-          <Logo />
+          <Logo className="h-6 w-auto sm:h-7" />
         </a>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
