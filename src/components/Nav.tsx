@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { ProofPill } from './ProofPill'
 
 const links = [
-  { href: '#studio', label: 'Studio' },
   { href: '#scope', label: 'Scope' },
   { href: '#formats', label: 'Pillars' },
   { href: '#record', label: 'Programmes' },

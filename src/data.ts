@@ -361,14 +361,14 @@ export const programmes = [
 
 export const proofPhotos = [
   {
-    src: '/images/events/skyline-toast.jpg',
-    alt: 'Four guests toasting at a table beside a night skyline',
-    caption: 'High-rise reception by the night skyline.',
-  },
-  {
     src: '/images/events/exec-dinner-crowd.jpg',
     alt: 'Guests at a packed evening executive dinner',
     caption: 'Packed evening executive dinner.',
+  },
+  {
+    src: '/images/events/skyline-toast.jpg',
+    alt: 'Four guests toasting at a table beside a night skyline',
+    caption: 'High-rise reception by the night skyline.',
   },
   {
     src: '/images/events/tech-educational-workshop.jpg',
