@@ -35,7 +35,7 @@ function HeroCopy() {
   return (
     <div className="rise max-w-5xl border-t border-mint/30 pt-6">
       <p className="text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
-        SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG
+        SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG · LONDON
       </p>
       <h1 className="mt-4 font-display text-[2.35rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.4rem]">
         Custom events, produced for the room you actually need.

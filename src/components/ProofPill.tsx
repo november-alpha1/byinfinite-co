@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const badges = ['SG', 'TYO', 'BKK', 'SEL', 'HKG'] as const
+const badges = ['SG', 'TYO', 'BKK', 'SEL', 'HKG', 'LDN'] as const
 
 const proofs = [
   'Up to 12,000 attendees at flagship summits',
@@ -26,7 +26,7 @@ export function ProofPill({ compact = false }: { compact?: boolean }) {
     <div
       className={`proof-pill group inline-flex max-w-full items-center rounded-full border border-white/15 bg-ink/45 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60 ${
         compact
-          ? 'h-9 gap-1.5 py-0.5 pr-2.5 pl-1 sm:h-10 sm:gap-2 sm:pr-3'
+          ? 'h-9 gap-1 py-0.5 pr-2 pl-1 sm:h-10 sm:gap-2 sm:pr-3'
           : 'gap-2 py-1.5 pr-3 pl-1.5 sm:gap-3 sm:pr-4'
       }`}
     >
@@ -47,9 +47,9 @@ export function ProofPill({ compact = false }: { compact?: boolean }) {
       </div>
 
       <div className={`flex min-w-0 items-center ${compact ? 'gap-1.5' : 'gap-2.5'}`}>
-        <span className="proof-dot relative inline-flex h-2 w-2 shrink-0 rounded-full bg-[#4BF5D0]" />
+        <span className={`proof-dot relative inline-flex h-2 w-2 shrink-0 rounded-full bg-[#4BF5D0] ${compact ? 'max-[379px]:hidden' : ''}`} />
         {compact ? (
-          <p className="text-[0.68rem] leading-4 tracking-[0.03em] text-paper sm:hidden">12,000+ attendees</p>
+          <p className="whitespace-nowrap text-[0.58rem] leading-4 tracking-[0.02em] text-paper sm:hidden">12,000+ attendees</p>
         ) : null}
         <p
           className={`tracking-[0.03em] text-paper ${

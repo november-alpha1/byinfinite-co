@@ -114,6 +114,10 @@ body {
   transform: translateX(16px);
 }
 
+.proof-pill:hover .proof-thumb:nth-child(6) {
+  transform: translateX(20px);
+}
+
 .proof-dot::after {
   content: "";
   position: absolute;
