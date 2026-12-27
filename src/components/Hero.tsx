@@ -11,7 +11,7 @@ export function Hero() {
         <div className="absolute inset-x-0 top-[18%] z-[1] flex justify-center px-5 sm:top-[22%]">
           <Logo className="h-8 w-auto drop-shadow-[0_10px_28px_rgba(11,14,17,0.72)] sm:h-10 lg:h-11" />
         </div>
-        <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
+        <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-36 sm:px-8 sm:pb-14 sm:pt-28">
           <HeroCopy />
         </div>
       </div>
@@ -34,7 +34,7 @@ function HeroImage({ className }: { className: string }) {
 function HeroCopy() {
   return (
     <div className="rise max-w-5xl border-t border-mint/30 pt-6">
-      <p className="text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
+      <p className="font-sans text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
         SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG · LONDON
       </p>
       <h1 className="mt-4 font-display text-[2.35rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.4rem]">
@@ -49,7 +49,7 @@ function HeroCopy() {
             href="#brief"
             className="inline-flex h-12 items-center justify-center bg-mint px-6 text-sm font-medium text-ink transition-colors hover:bg-paper"
           >
-            Design the room
+            Design your event
           </a>
           <a
             href="#studio"
