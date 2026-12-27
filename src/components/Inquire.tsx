@@ -1,6 +1,7 @@
 const typeformUrl = 'https://form.typeform.com/to/xlKujmCf'
 const typeformEmbedUrl =
   'https://form.typeform.com/to/xlKujmCf?typeform-embed-id=infinite&typeform-embed=embed-widget&embed-hide-headers=true&embed-hide-footer=true&embed-opacity=100'
+const calendlyUrl = 'https://calendly.com/nate-teamz/infinite-intro-call'
 
 export function Inquire() {
   return (
@@ -23,17 +24,27 @@ export function Inquire() {
           />
         </div>
 
-        <p className="mt-5 text-sm text-secondary">
-          Prefer full screen?{' '}
+        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm text-secondary">
+            Prefer full screen?{' '}
+            <a
+              href={typeformUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-jade underline decoration-jade/30 underline-offset-4 transition-colors hover:text-jadehover"
+            >
+              Open the 3-step form
+            </a>
+          </p>
           <a
-            href={typeformUrl}
+            href={calendlyUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-jade underline decoration-jade/30 underline-offset-4 transition-colors hover:text-jadehover"
+            className="text-sm text-jade underline decoration-jade/30 underline-offset-4 transition-colors hover:text-jadehover"
           >
-            Open the 3-step form
+            Book a 30-min call
           </a>
-        </p>
+        </div>
       </div>
     </section>
   )
