@@ -42,7 +42,7 @@ function HeroCopy() {
       </h1>
       <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <p className="max-w-xl text-sm leading-6 text-soft sm:text-base sm:leading-7">
-          Flagship AI and frontier events across Asia Pacific. We produce custom summits, hackathons, and executive gatherings for builders, founders, and investors.
+          Flagship AI and frontier events across Asia Pacific by Infinite. We produce custom experiences, hackathons, dinners, and executive gatherings for builders, founders, and investors.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
           <a
