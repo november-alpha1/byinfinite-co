@@ -65,14 +65,14 @@ export const pillars = [
   },
   {
     id: 'gatherings',
-    name: 'Curated Brand & Cultural Gatherings',
+    name: 'Curated Brand & AI Film Festival',
     photo: '/images/events/vip-press-wall.jpg',
     photoAlt: 'Guests on a VIP press wall at a summit',
-    summary: 'A hosted room for the right people, timed to a dinner, a side event, or a cultural programme.',
+    summary: 'A hosted room for the right people, timed to a dinner, a side event, or an AI Film Festival.',
     fields: {
       'Who It Is For':
-        'Brands and partners who need a short, deliberate list of people together during an anchor week or a cultural moment.',
-      Format: 'A curated dinner, a brand side event, or a film and culture showcase.',
+        'Brands and partners who need a short, deliberate list of people together during an anchor week or an AI Film Festival.',
+      Format: 'A curated dinner, a brand side event, or an AI Film Festival.',
       'What We Run': 'Guest selection, venue, production, hosting, and guest flow.',
       'What You Get':
         'Time with the people who should meet, in a room held under your name and paced for the conversation.',
@@ -139,16 +139,16 @@ export const formats = [
     },
   },
   {
-    id: 'Film and Culture Showcase',
-    title: 'Film and Culture Showcase',
-    line: 'An evening or festival programme where culture carries the conversation.',
+    id: 'AI Film Festival',
+    title: 'AI Film Festival',
+    line: 'An AI Film Festival, held as an evening or a festival programme.',
     runs: 'Curation, venue, screening or showcase production, and guest flow.',
-    holds: 'A cultural room with a clear host, a clear audience, and a clear close.',
+    holds: 'An AI Film Festival with a clear host, a clear audience, and a clear close.',
     fields: {
       'Who It Is For': 'Guests who come for the work on screen or on stage, and the hosts who want that room.',
-      Format: 'A film and culture showcase, held as an evening or a festival programme.',
+      Format: 'An AI Film Festival, held as an evening or a festival programme.',
       'What We Run': 'Curation, venue, screening or showcase production, and guest flow.',
-      'What You Get': 'A cultural room with a clear host, a clear audience, and a clear close.',
+      'What You Get': 'An AI Film Festival with a clear host, a clear audience, and a clear close.',
       'Typical Scale': '50 to 150 guests.',
     },
   },
@@ -270,9 +270,9 @@ export const programmes = [
     name: 'Tokyo AI Film Festival',
     status: 'Upcoming · April 2027',
     location: 'Tokyo, Japan.',
-    type: 'Upcoming cultural showcase.',
+    type: 'Upcoming AI Film Festival.',
     summary:
-      'An upcoming international AI film festival and awards showcase, held during TEAMZ AI Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
+      'An upcoming international AI Film Festival and awards showcase, held during TEAMZ AI Summit 2027 in Tokyo across Short Film, Animation, and Commercial categories.',
     metrics: [
       { value: '2027', label: 'April, Tokyo' },
       { value: '03', label: 'Award categories' },
