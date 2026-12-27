@@ -337,9 +337,9 @@ export const programmes = [
 
 export const proofPhotos = [
   {
-    src: '/images/events/taff-tokyo-street-installation.jpg',
-    alt: 'Glowing taff. tokyo ai film festival street installation in Tokyo at night',
-    caption: 'Tokyo AI Film Festival street installation in Tokyo.',
+    src: '/images/events/skyline-toast.jpg',
+    alt: 'Four guests toasting at a table beside a night skyline',
+    caption: 'High-rise reception by the night skyline.',
   },
   {
     src: '/images/events/exec-dinner-crowd.jpg',
@@ -350,11 +350,6 @@ export const proofPhotos = [
     src: '/images/events/tokyo-tower-terrace.jpg',
     alt: 'Rooftop terrace overlooking Tokyo Tower',
     caption: 'Tokyo rooftop venue overlooking Tokyo Tower.',
-  },
-  {
-    src: '/images/events/skyline-toast.jpg',
-    alt: 'Guests at a high-rise executive reception',
-    caption: 'High-rise executive reception.',
   },
   {
     src: '/images/events/activation-checkin.jpg',
