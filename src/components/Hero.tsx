@@ -52,10 +52,10 @@ function HeroCopy() {
             Design your event
           </a>
           <a
-            href="#studio"
+            href="#rooms"
             className="inline-flex h-12 items-center justify-center border border-paper/30 px-6 text-sm text-paper transition-colors hover:border-mint hover:text-mint"
           >
-            Enter the studio
+            See our work
           </a>
         </div>
       </div>
