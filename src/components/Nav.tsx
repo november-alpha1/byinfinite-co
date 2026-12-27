@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Logo } from './Logo'
+import { ProofPill } from './ProofPill'
 
 const links = [
   { href: '#studio', label: 'Studio' },
@@ -36,8 +36,8 @@ export function Nav() {
             : 'border-white/10 bg-ink/72'
         }`}
       >
-        <a href="#top" className="flex items-center" aria-label="Infinite home">
-          <Logo className="h-6 w-auto sm:h-7" />
+        <a href="#top" className="flex min-w-0 items-center" aria-label="Infinite home">
+          <ProofPill compact />
         </a>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">

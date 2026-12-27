@@ -1,4 +1,4 @@
-import { ProofPill } from './ProofPill'
+import { Logo } from './Logo'
 
 export function Hero() {
   return (
@@ -9,7 +9,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,14,17,0.62)_0%,rgba(11,14,17,0.28)_38%,rgba(11,14,17,0.7)_72%,#0b0e11_100%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,14,17,0.58)_0%,rgba(11,14,17,0.2)_52%,rgba(11,14,17,0.12)_100%)]" />
         <div className="absolute inset-x-0 top-[18%] z-[1] flex justify-center px-5 sm:top-[22%]">
-          <ProofPill />
+          <Logo className="h-8 w-auto drop-shadow-[0_10px_28px_rgba(11,14,17,0.72)] sm:h-10 lg:h-11" />
         </div>
         <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
           <HeroCopy />
