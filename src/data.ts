@@ -286,6 +286,23 @@ export const programmes = [
     photoAlt: 'Humanoid figure on the Tokyo AI Film Festival red carpet',
     photoClass: 'object-cover object-top',
     surface: 'dark',
+    sponsors: [
+      {
+        name: 'ElevenLabs',
+        logo: '/images/logos/elevenlabs-white.svg',
+        className: 'h-4 sm:h-5',
+      },
+      {
+        name: 'Kling AI',
+        logo: '/images/logos/kling-ai-white.png',
+        className: 'h-4 sm:h-5',
+      },
+      {
+        name: 'CapCut',
+        logo: '/images/logos/capcut-white.svg',
+        className: 'h-4 sm:h-5',
+      },
+    ],
   },
   {
     id: 'cardano',
@@ -332,6 +349,13 @@ export const programmes = [
     photoAlt: 'Players on an indoor pickleball court',
     photoClass: 'object-cover object-[68%_42%]',
     surface: 'dark',
+    sponsors: [
+      {
+        name: 'Slash Vision Labs',
+        logo: '/images/logos/slash-vision-white.svg',
+        className: 'h-4 sm:h-5',
+      },
+    ],
   },
 ] as const
 
@@ -379,6 +403,18 @@ export const activations = [
     id: 'money2020',
     name: 'Money20/20',
     logo: '/images/activations/money2020-white.png',
+    className: 'h-12 sm:h-14',
+  },
+  {
+    id: 'icebath',
+    name: 'The Ice Bath Club',
+    logo: '/images/activations/theicebathclub-white.svg',
+    className: 'h-12 sm:h-14',
+  },
+  {
+    id: 'sohohouse',
+    name: 'Soho House',
+    logo: '/images/activations/sohohouse-white.png',
     className: 'h-12 sm:h-14',
   },
   {

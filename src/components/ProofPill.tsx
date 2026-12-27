@@ -3,8 +3,8 @@ import { useEffect, useState } from 'react'
 const badges = ['SG', 'TYO', 'BKK', 'SEL', 'HKG'] as const
 
 const proofs = [
-  '10,000+ builders & founders onboarded',
   'Up to 12,000 attendees at flagship summits',
+  '10,000+ builders & founders onboarded',
   'Singapore · Tokyo · Bangkok · Bengaluru',
 ] as const
 
@@ -23,7 +23,7 @@ export function ProofPill() {
   }, [])
 
   return (
-    <div className="proof-pill group mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-ink/45 py-1.5 pr-3 pl-1.5 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60 sm:gap-3 sm:pr-4">
+    <div className="proof-pill group inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-ink/45 py-1.5 pr-3 pl-1.5 shadow-[0_10px_30px_rgba(11,14,17,0.28)] backdrop-blur-md transition-[border-color,background-color] duration-300 hover:border-white/30 hover:bg-ink/60 sm:gap-3 sm:pr-4">
       <div className="flex items-center pl-1" aria-hidden="true">
         {badges.map((badge, badgeIndex) => (
           <span

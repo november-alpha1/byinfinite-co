@@ -5,16 +5,11 @@ export function Record() {
   return (
     <section id="record" className="border-t border-mint/15 bg-ink">
       <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
-        <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
-          <div>
-            <p className="text-[0.7rem] tracking-[0.28em] text-mint">SELECTED PROGRAMMES / TRACK RECORD</p>
-            <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
-              Four programmes. Named, and linked.
-            </h2>
-          </div>
-          <p className="max-w-xl text-sm leading-7 text-soft">
-            Advisory work in Tokyo, two upcoming rooms in April 2027, and a completed developer hackathon across Asia Pacific.
-          </p>
+        <div>
+          <p className="text-[0.7rem] tracking-[0.28em] text-mint">SELECTED PROGRAMMES / TRACK RECORD</p>
+          <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
+            Four programmes. Named, and linked.
+          </h2>
         </div>
 
         <div className="mt-12 grid gap-px border border-mint/15 bg-mint/15 sm:grid-cols-3">
@@ -88,6 +83,23 @@ export function Record() {
                 >
                   {programme.linkLabel}
                 </a>
+
+                {'sponsors' in programme ? (
+                  <div className="mt-auto border-t border-mint/15 pt-5">
+                    <p className="text-[0.68rem] tracking-[0.16em] text-mute uppercase">Sponsors</p>
+                    <ul className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-3">
+                      {programme.sponsors.map((sponsor) => (
+                        <li key={sponsor.name} className="flex items-center">
+                          <img
+                            src={sponsor.logo}
+                            alt={sponsor.name}
+                            className={`w-auto object-contain opacity-90 ${sponsor.className}`}
+                          />
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
               </div>
             </article>
           ))}

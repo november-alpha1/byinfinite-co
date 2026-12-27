@@ -8,14 +8,8 @@ export function Hero() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(11,14,17,0.18)_0%,rgba(11,14,17,0.55)_62%,rgba(11,14,17,0.88)_100%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,14,17,0.62)_0%,rgba(11,14,17,0.28)_38%,rgba(11,14,17,0.7)_72%,#0b0e11_100%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,14,17,0.58)_0%,rgba(11,14,17,0.2)_52%,rgba(11,14,17,0.12)_100%)]" />
-        <div className="pointer-events-none absolute inset-x-0 top-[16%] z-[1] flex justify-center px-5 sm:top-[18%]">
-          <img
-            src="/images/logo-mint.png"
-            alt=""
-            className="h-8 w-auto opacity-90 drop-shadow-[0_10px_28px_rgba(11,14,17,0.72)] sm:h-10 lg:h-11"
-            width={1752}
-            height={324}
-          />
+        <div className="absolute inset-x-0 top-[18%] z-[1] flex justify-center px-5 sm:top-[22%]">
+          <ProofPill />
         </div>
         <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
           <HeroCopy />
@@ -43,9 +37,6 @@ function HeroCopy() {
       <p className="text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
         SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG
       </p>
-      <div className="mt-4">
-        <ProofPill />
-      </div>
       <h1 className="mt-4 font-display text-[2.35rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.4rem]">
         Custom events, produced for the room you actually need.
       </h1>
