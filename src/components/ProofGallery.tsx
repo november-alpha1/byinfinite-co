@@ -19,11 +19,11 @@ export function ProofGallery() {
         </div>
 
         <div className="mt-12 grid gap-4 lg:grid-cols-12">
-          <figure className="self-start overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] lg:col-span-7">
+          <figure className="flex h-full flex-col overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)] lg:col-span-7">
             <img
               src={featured.src}
               alt={featured.alt}
-              className="aspect-[16/9] w-full object-cover object-[72%_center]"
+              className="aspect-[16/9] w-full object-cover object-[72%_center] lg:aspect-auto lg:min-h-0 lg:flex-1"
             />
             <figcaption className="px-4 py-3 text-sm text-secondary">{featured.caption}</figcaption>
           </figure>
