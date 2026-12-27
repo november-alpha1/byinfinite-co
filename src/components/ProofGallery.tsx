@@ -59,7 +59,7 @@ export function ProofGallery() {
       <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
         <div>
           <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">FROM THE ROOM</p>
-          <h2 className="mt-4 text-balance font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext sm:text-6xl sm:leading-[1.06]">
+          <h2 className="mt-4 text-balance font-display text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext sm:text-6xl sm:leading-[1.1]">
             Real venues. Packed rooms. Live activations.
           </h2>
         </div>

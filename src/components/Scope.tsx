@@ -15,7 +15,7 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
             <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">SCOPE</p>
-            <h2 className="mt-4 text-balance font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext sm:text-6xl sm:leading-[1.06]">
+            <h2 className="mt-4 text-balance font-display text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext sm:text-6xl sm:leading-[1.1]">
               Design your event.
             </h2>
           </div>
@@ -56,7 +56,7 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
             <div className="border-b border-line pb-4">
               <p className="text-[0.7rem] tracking-[0.24em] text-jade">LIVE BRIEF</p>
             </div>
-            <h3 className="mt-6 font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext">{format.title}</h3>
+            <h3 className="mt-6 font-display text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext">{format.title}</h3>
             <p className="mt-4 text-sm leading-6 text-secondary">{format.line}</p>
             <dl className="mt-8 space-y-4 text-sm">
               <BriefRow label="Audience" value={scope.audience} />
