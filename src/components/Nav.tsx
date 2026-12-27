@@ -28,16 +28,16 @@ export function Nav() {
   }, [open])
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled || open
-          ? 'border-b border-mint/15 bg-ink/92 backdrop-blur-md'
-          : 'border-b border-transparent bg-gradient-to-b from-ink/70 to-transparent'
-      }`}
-    >
-      <div className="mx-auto flex h-[4.25rem] max-w-[1400px] items-center justify-between px-5 sm:px-8">
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5">
+      <div
+        className={`mx-auto flex h-[3.6rem] max-w-[1400px] items-center justify-between rounded-full border px-4 backdrop-blur-md transition-colors duration-300 sm:px-5 ${
+          scrolled || open
+            ? 'border-white/10 bg-ink/88 shadow-[0_10px_30px_rgba(11,14,17,0.28)]'
+            : 'border-white/10 bg-ink/72'
+        }`}
+      >
         <a href="#top" className="flex items-center" aria-label="Infinite home">
-          <Logo className="h-6 w-auto sm:h-7" />
+          <Logo />
         </a>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
@@ -52,7 +52,7 @@ export function Nav() {
           ))}
           <a
             href="#scope"
-            className="inline-flex h-10 items-center bg-mint px-4 text-[0.8rem] font-medium tracking-[0.04em] text-ink transition-colors hover:bg-paper"
+            className="inline-flex h-10 items-center rounded-full bg-mint px-4 text-[0.8rem] font-medium tracking-[0.04em] text-ink transition-colors hover:bg-paper"
           >
             Design a Room
           </a>
@@ -61,13 +61,13 @@ export function Nav() {
         <div className="flex items-center gap-3 lg:hidden">
           <a
             href="#scope"
-            className="inline-flex h-9 items-center bg-mint px-3 text-xs font-medium text-ink"
+            className="inline-flex h-9 items-center rounded-full bg-mint px-3 text-xs font-medium text-ink"
           >
             Design a Room
           </a>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center border border-mint/30 text-paper"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-mint/30 text-paper"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -82,7 +82,7 @@ export function Nav() {
       </div>
 
       {open ? (
-        <nav id="mobile-nav" className="border-t border-mint/10 bg-ink px-5 py-6 lg:hidden" aria-label="Mobile">
+        <nav id="mobile-nav" className="mx-auto mt-2 max-w-[1400px] rounded-3xl border border-white/10 bg-ink px-5 py-6 lg:hidden" aria-label="Mobile">
           <div className="flex flex-col gap-4">
             {links.map((link) => (
               <a

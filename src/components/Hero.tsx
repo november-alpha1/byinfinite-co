@@ -1,19 +1,11 @@
 export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink">
-      <div className="relative hidden min-h-[100svh] lg:block">
+      <div className="relative min-h-[100svh]">
         <HeroImage className="absolute inset-0 h-full w-full object-cover object-[center_42%]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,15,20,0.28)_0%,rgba(11,15,20,0.08)_34%,rgba(11,15,20,0.55)_68%,#0b0f14_100%)]" />
-        <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-8 pb-14 pt-28">
-          <HeroCopy />
-        </div>
-      </div>
-
-      <div className="lg:hidden">
-        <div className="pt-[4.25rem]">
-          <HeroImage className="h-auto w-full" />
-        </div>
-        <div className="px-5 py-8">
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,14,17,0.58)_0%,rgba(11,14,17,0.22)_36%,rgba(11,14,17,0.62)_70%,#0b0e11_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,14,17,0.55)_0%,rgba(11,14,17,0.18)_52%,rgba(11,14,17,0.08)_100%)]" />
+        <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
           <HeroCopy />
         </div>
       </div>
@@ -23,22 +15,13 @@ export function Hero() {
 
 function HeroImage({ className }: { className: string }) {
   return (
-    <picture>
-      <source
-        type="image/webp"
-        srcSet="/images/hero-rooftop-1280.webp 1280w, /images/hero-rooftop.webp 2048w"
-        sizes="100vw"
-      />
-      <img
-        src="/images/hero-rooftop.png"
-        srcSet="/images/hero-rooftop-1280.jpg 1280w, /images/hero-rooftop.jpg 2048w, /images/hero-rooftop.png 2048w"
-        sizes="100vw"
-        alt="Guests on a twilight rooftop, with the Infinite mark in the sky above the city"
-        className={className}
-        width={2048}
-        height={1152}
-      />
-    </picture>
+    <img
+      src="/images/events/exec-dinner-crowd.jpg"
+      alt="Guests at a packed evening executive dinner"
+      className={className}
+      width={1920}
+      height={1279}
+    />
   )
 }
 
@@ -48,7 +31,7 @@ function HeroCopy() {
       <p className="text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
         SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG
       </p>
-      <h1 className="mt-4 font-display text-[2.7rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[6.4rem]">
+      <h1 className="mt-4 font-display text-[2.45rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.6rem]">
         Custom events, produced for the room you actually need.
       </h1>
       <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">

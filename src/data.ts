@@ -31,6 +31,8 @@ export const pillars = [
   {
     id: 'builders',
     name: 'Builder & Hackathon Programmes',
+    photo: '/images/events/workshop-loft.jpg',
+    photoAlt: 'Workshop session in a sunlit waterfront loft',
     summary: 'A working room for the people who build, and for the partners who need to meet them.',
     fields: {
       'Who It Is For':
@@ -47,6 +49,8 @@ export const pillars = [
   {
     id: 'summits',
     name: 'Executive Summits & Thought Leadership',
+    photo: '/images/events/skyline-toast.jpg',
+    photoAlt: 'Guests at a high-rise executive reception',
     summary: 'A closed programme for senior commercial and technical leaders.',
     fields: {
       'Who It Is For':
@@ -62,6 +66,8 @@ export const pillars = [
   {
     id: 'gatherings',
     name: 'Curated Brand & Cultural Gatherings',
+    photo: '/images/events/vaulted-mixer-crowd.jpg',
+    photoAlt: 'Packed networking reception under a vaulted ceiling',
     summary: 'A hosted room for the right people, timed to a dinner, a side event, or a cultural programme.',
     fields: {
       'Who It Is For':
@@ -256,6 +262,7 @@ export const programmes = [
     linkLabel: 'teamz.co.jp',
     logo: '/images/programmes/ts27-full-dark.svg',
     logoAlt: 'TEAMZ Summit 27',
+    media: 'video',
     surface: 'dark',
   },
   {
@@ -274,6 +281,10 @@ export const programmes = [
     linkLabel: 'Festival calendar',
     logo: '/images/programmes/taff-viewfinder-white.png',
     logoAlt: 'Tokyo AI Film Festival',
+    media: 'image',
+    photo: '/images/programmes/taff-redcarpet-humanoid.jpg',
+    photoAlt: 'Humanoid figure on the Tokyo AI Film Festival red carpet',
+    photoClass: 'object-cover object-top',
     surface: 'dark',
   },
   {
@@ -294,6 +305,10 @@ export const programmes = [
     linkLabel: 'Hackathon page',
     logo: '/images/programmes/cardano-hackathon-asia-white.png',
     logoAlt: 'Cardano Hackathon Asia',
+    media: 'image',
+    photo: '/images/programmes/cardano-hackathon-stage.jpg',
+    photoAlt: 'Cardano Hackathon Asia IBW Edition 2025 Grand Finale stage',
+    photoClass: 'object-cover object-center',
     surface: 'dark',
   },
   {
@@ -312,9 +327,49 @@ export const programmes = [
     linkLabel: 'Event page',
     logo: '/images/programmes/agentic-commerce-open-cover.png',
     logoAlt: 'Agentic Commerce Open',
+    media: 'image',
     photo: '/images/programmes/agentic-commerce-open-court.jpg',
     photoAlt: 'Players on an indoor pickleball court',
+    photoClass: 'object-cover object-[68%_42%]',
     surface: 'dark',
+  },
+] as const
+
+export const proofPhotos = [
+  {
+    src: '/images/events/workshop-loft.jpg',
+    alt: 'Workshop session in a sunlit waterfront loft',
+    caption: 'Workshop and executive session in a waterfront loft.',
+  },
+  {
+    src: '/images/events/tokyo-tower-terrace.jpg',
+    alt: 'Rooftop terrace overlooking Tokyo Tower',
+    caption: 'Tokyo rooftop venue overlooking Tokyo Tower.',
+  },
+  {
+    src: '/images/events/vaulted-mixer-crowd.jpg',
+    alt: 'Packed networking reception under a vaulted ceiling',
+    caption: 'Packed networking reception.',
+  },
+  {
+    src: '/images/events/skyline-toast.jpg',
+    alt: 'Guests at a high-rise executive reception',
+    caption: 'High-rise executive reception.',
+  },
+  {
+    src: '/images/events/activation-checkin.jpg',
+    alt: 'Guest holding a partner check-in card with QR codes',
+    caption: 'On-site partner check-in activation.',
+  },
+  {
+    src: '/images/events/activation-sauna.jpg',
+    alt: 'Branded wellness sauna with a Glacier Drop mark on the glass',
+    caption: 'Branded wellness sauna activation.',
+  },
+  {
+    src: '/images/events/activation-icebath.jpg',
+    alt: 'Branded ice bath installation with The Ice Shower signage',
+    caption: 'Branded ice bath activation.',
   },
 ] as const
 

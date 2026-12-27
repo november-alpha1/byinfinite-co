@@ -93,30 +93,30 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
   }
 
   return (
-    <section id="brief" className="border-t border-mint/15 bg-ink">
+    <section id="brief" className="border-t border-line bg-cream">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[0.85fr_1.15fr]">
         <div>
-          <p className="text-[0.7rem] tracking-[0.28em] text-mint">BRIEF</p>
-          <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
+          <p className="text-[0.7rem] tracking-[0.28em] text-jade">BRIEF</p>
+          <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-inktext sm:text-6xl">
             Have a room in mind?
           </h2>
-          <p className="mt-6 max-w-md text-base leading-7 text-soft">
+          <p className="mt-6 max-w-md text-base leading-7 text-secondary">
             Tell us who you want in the room and what you want them to walk away with. We handle curation, programming, production, and follow-up across Asia Pacific.
           </p>
         </div>
 
-        <div className="border border-mint/15 bg-panel p-5 sm:p-8">
+        <div className="border border-line bg-white p-5 shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:p-8">
           {submitted ? (
             <div className="flex min-h-[26rem] flex-col justify-center">
-              <p className="text-[0.7rem] tracking-[0.24em] text-mint">BRIEF READY</p>
-              <h3 className="mt-4 font-display text-4xl text-paper">Your brief is ready to send.</h3>
-              <p className="mt-4 max-w-lg text-sm leading-7 text-soft">
+              <p className="text-[0.7rem] tracking-[0.24em] text-jade">BRIEF READY</p>
+              <h3 className="mt-4 font-display text-4xl text-inktext">Your brief is ready to send.</h3>
+              <p className="mt-4 max-w-lg text-sm leading-7 text-secondary">
                 This page does not store submissions. Copy the prepared brief to keep it.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <button
                   type="button"
-                  className="inline-flex h-12 items-center justify-center bg-mint px-6 text-sm font-medium text-ink hover:bg-paper"
+                  className="inline-flex h-12 items-center justify-center bg-jade px-6 text-sm font-medium text-white hover:bg-jadehover"
                   onClick={() => {
                     void copyBrief()
                   }}
@@ -125,7 +125,7 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
                 </button>
                 <button
                   type="button"
-                  className="inline-flex h-12 items-center justify-center border border-mint/30 px-6 text-sm text-paper hover:border-mint hover:text-mint"
+                  className="inline-flex h-12 items-center justify-center border border-line px-6 text-sm text-inktext hover:border-jade hover:text-jade"
                   onClick={() => {
                     setSubmitted(false)
                     setCopied(false)
@@ -154,7 +154,7 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
                 />
               </div>
               <div>
-                <label htmlFor="brief-notes" className="block text-sm text-soft">
+                <label htmlFor="brief-notes" className="block text-sm text-secondary">
                   Brief and audience notes
                 </label>
                 <textarea
@@ -165,15 +165,15 @@ export function Inquire({ scope, carriedBrief }: InquireProps) {
                   onChange={(event) => update('brief', event.target.value)}
                   aria-invalid={Boolean(errors.brief)}
                   aria-describedby={errors.brief ? 'brief-error' : undefined}
-                  className="mt-2 w-full border border-mint/15 bg-ink px-4 py-3 text-sm leading-6 text-paper outline-none focus:border-mint/50"
+                  className="mt-2 w-full border border-line bg-cream px-4 py-3 text-sm leading-6 text-inktext outline-none focus:border-jade"
                 />
                 {errors.brief ? (
-                  <p id="brief-error" className="mt-2 text-sm text-[#e7b2a8]">
+                  <p id="brief-error" className="mt-2 text-sm text-[#9f3d32]">
                     {errors.brief}
                   </p>
                 ) : null}
               </div>
-              <button type="submit" className="inline-flex h-12 items-center bg-mint px-6 text-sm font-medium text-ink hover:bg-paper">
+              <button type="submit" className="inline-flex h-12 items-center bg-jade px-6 text-sm font-medium text-white hover:bg-jadehover">
                 Prepare brief
               </button>
             </form>
@@ -197,7 +197,7 @@ type FieldProps = {
 function Field({ id, label, value, error, type = 'text', autoComplete, onChange }: FieldProps) {
   return (
     <div>
-      <label htmlFor={id} className="block text-sm text-soft">
+      <label htmlFor={id} className="block text-sm text-secondary">
         {label}
       </label>
       <input
@@ -209,10 +209,10 @@ function Field({ id, label, value, error, type = 'text', autoComplete, onChange 
         onChange={(event) => onChange(event.target.value)}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined}
-        className="mt-2 h-12 w-full border border-mint/15 bg-ink px-4 text-sm text-paper outline-none focus:border-mint/50"
+        className="mt-2 h-12 w-full border border-line bg-cream px-4 text-sm text-inktext outline-none focus:border-jade"
       />
       {error ? (
-        <p id={`${id}-error`} className="mt-2 text-sm text-[#e7b2a8]">
+        <p id={`${id}-error`} className="mt-2 text-sm text-[#9f3d32]">
           {error}
         </p>
       ) : null}
@@ -232,7 +232,7 @@ type SelectFieldProps = {
 function SelectField({ id, label, value, error, options, onChange }: SelectFieldProps) {
   return (
     <div>
-      <label htmlFor={id} className="block text-sm text-soft">
+      <label htmlFor={id} className="block text-sm text-secondary">
         {label}
       </label>
       <select
@@ -242,7 +242,7 @@ function SelectField({ id, label, value, error, options, onChange }: SelectField
         onChange={(event) => onChange(event.target.value)}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined}
-        className="mt-2 h-12 w-full border border-mint/15 bg-ink px-4 text-sm text-paper outline-none focus:border-mint/50"
+        className="mt-2 h-12 w-full border border-line bg-cream px-4 text-sm text-inktext outline-none focus:border-jade"
       >
         <option value="">Select</option>
         {options.map((option) => (
@@ -252,7 +252,7 @@ function SelectField({ id, label, value, error, options, onChange }: SelectField
         ))}
       </select>
       {error ? (
-        <p id={`${id}-error`} className="mt-2 text-sm text-[#e7b2a8]">
+        <p id={`${id}-error`} className="mt-2 text-sm text-[#9f3d32]">
           {error}
         </p>
       ) : null}

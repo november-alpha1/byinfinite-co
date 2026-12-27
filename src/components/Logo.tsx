@@ -1,28 +1,26 @@
 type LogoProps = {
   className?: string
-  tone?: 'mint' | 'lockup'
+  markClassName?: string
+  wordmarkClassName?: string
+  showWordmark?: boolean
 }
 
-export function Logo({ className = 'h-7 w-auto', tone = 'mint' }: LogoProps) {
-  if (tone === 'lockup') {
-    return (
-      <img
-        src="/images/logo-black-on-mint.png"
-        alt="Infinite"
-        className={className}
-        width={1932}
-        height={506}
-      />
-    )
-  }
-
+export function Logo({
+  className = '',
+  markClassName = 'h-6 w-auto sm:h-7',
+  wordmarkClassName = 'font-display text-[1.65rem] leading-none tracking-[-0.03em] text-paper',
+  showWordmark = true,
+}: LogoProps) {
   return (
-    <img
-      src="/images/logo-mint.png"
-      alt="Infinite"
-      className={className}
-      width={1752}
-      height={324}
-    />
+    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+      <img
+        src="/images/brand/infinite-mark-transparent.png"
+        alt=""
+        className={markClassName}
+        width={796}
+        height={307}
+      />
+      {showWordmark ? <span className={wordmarkClassName}>Infinite</span> : null}
+    </span>
   )
 }

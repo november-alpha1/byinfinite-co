@@ -1,4 +1,5 @@
 import { activations, programmes, record } from '../data'
+import { TeamzFilm } from './TeamzFilm'
 
 export function Record() {
   return (
@@ -28,42 +29,34 @@ export function Record() {
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {programmes.map((programme, index) => (
             <article key={programme.id} className="flex h-full flex-col border border-mint/15 bg-panel">
-              <div
-                className={`relative flex items-center justify-center overflow-hidden bg-ink ${
-                  'photo' in programme ? 'md:h-72' : 'h-56 md:h-72'
-                }`}
-              >
-                {'photo' in programme ? (
-                  <div className="grid w-full md:h-full md:grid-cols-2">
-                    <img
-                      src={programme.photo}
-                      alt={programme.photoAlt}
-                      className="h-48 w-full object-cover object-[68%_42%] md:h-full"
-                    />
-                    <div className="flex items-center justify-center bg-[#f4f1ea] p-4 md:h-full md:p-5">
-                      <img
-                        src={programme.logo}
-                        alt={programme.logoAlt}
-                        className="h-auto w-full max-w-[280px] object-contain md:max-h-full md:max-w-none"
-                      />
-                    </div>
-                  </div>
+              <div className="relative aspect-video overflow-hidden bg-ink">
+                {programme.media === 'video' ? (
+                  <TeamzFilm />
                 ) : (
                   <img
-                    src={programme.logo}
-                    alt={programme.logoAlt}
-                    className={`h-auto w-full object-contain ${
-                      programme.id === 'teamz'
-                        ? 'max-h-36 max-w-[420px] px-10 py-6 sm:max-h-44 sm:px-14'
-                        : programme.id === 'taff'
-                          ? 'max-h-44 max-w-[240px] px-8'
-                          : 'max-h-20 max-w-[340px] px-8'
-                    }`}
+                    src={programme.photo}
+                    alt={programme.photoAlt}
+                    className={`h-full w-full ${programme.photoClass}`}
                   />
                 )}
               </div>
 
               <div className="flex flex-1 flex-col px-5 py-6 sm:px-7 sm:py-7">
+                <div className="mb-5 flex h-12 items-center">
+                  <img
+                    src={programme.logo}
+                    alt={programme.logoAlt}
+                    className={`w-auto object-contain ${
+                      programme.id === 'teamz'
+                        ? 'max-h-10 max-w-[180px]'
+                        : programme.id === 'taff'
+                          ? 'max-h-12 max-w-[140px]'
+                          : programme.id === 'aco'
+                            ? 'max-h-12 max-w-[160px] bg-[#f4f1ea] px-2 py-1'
+                            : 'max-h-8 max-w-[200px]'
+                    }`}
+                  />
+                </div>
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="inline-flex border border-mint/30 px-3 py-1 text-[0.68rem] tracking-[0.16em] text-mint uppercase">
                     {programme.status}
@@ -78,7 +71,7 @@ export function Record() {
                 </p>
                 <p className="mt-4 text-sm leading-7 text-soft">{programme.summary}</p>
 
-                <dl className={`mt-6 grid gap-4 border-t border-mint/15 pt-5 ${programme.metrics.length > 2 ? 'grid-cols-2' : 'grid-cols-2'}`}>
+                <dl className="mt-6 grid grid-cols-2 gap-4 border-t border-mint/15 pt-5">
                   {programme.metrics.map((metric) => (
                     <div key={metric.label}>
                       <dt className="text-[0.68rem] tracking-[0.14em] text-mute uppercase">{metric.label}</dt>
