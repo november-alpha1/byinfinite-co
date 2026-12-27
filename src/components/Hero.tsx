@@ -1,3 +1,5 @@
+import { ProofPill } from './ProofPill'
+
 export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-ink">
@@ -31,7 +33,10 @@ function HeroCopy() {
       <p className="text-[0.7rem] tracking-[0.28em] text-mint sm:text-xs">
         SINGAPORE · TOKYO · BANGKOK · SEOUL · HONG KONG
       </p>
-      <h1 className="mt-4 font-display text-[2.45rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.6rem]">
+      <div className="mt-4">
+        <ProofPill />
+      </div>
+      <h1 className="mt-4 font-display text-[2.35rem] leading-[0.94] tracking-[-0.03em] text-paper sm:text-6xl lg:text-[5.4rem]">
         Custom events, produced for the room you actually need.
       </h1>
       <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
