@@ -371,9 +371,10 @@ export const proofPhotos = [
     caption: 'Packed evening executive dinner.',
   },
   {
-    src: '/images/events/tokyo-tower-terrace.jpg',
-    alt: 'Rooftop terrace overlooking Tokyo Tower',
-    caption: 'Tokyo rooftop venue overlooking Tokyo Tower.',
+    src: '/images/events/tech-educational-workshop.jpg',
+    alt: 'Speaker presenting a technical workshop in front of a large screen',
+    caption: 'Tech Educational Workshops. Hands-on technical briefings, academy sessions, and partner training rooms across Asia Pacific and London.',
+    portrait: true,
   },
   {
     src: '/images/events/activation-checkin.jpg',

@@ -14,7 +14,7 @@ export function ProofGallery() {
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-7 text-secondary">
-            Photographs from rooms Infinite has produced: receptions, rooftop venues, and on-site partner activations.
+            Photographs from rooms Infinite has produced: receptions, technical workshops, and on-site partner activations.
           </p>
         </div>
 
@@ -31,7 +31,15 @@ export function ProofGallery() {
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
             {rest.slice(0, 2).map((photo) => (
               <figure key={photo.src} className="overflow-hidden border border-line bg-white shadow-[0_18px_40px_rgba(18,20,23,0.06)]">
-                <img src={photo.src} alt={photo.alt} className="aspect-[16/10] w-full object-cover" />
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  className={
+                    'portrait' in photo && photo.portrait
+                      ? 'aspect-[4/5] w-full object-cover object-center'
+                      : 'aspect-[16/10] w-full object-cover'
+                  }
+                />
                 <figcaption className="px-4 py-3 text-sm text-secondary">{photo.caption}</figcaption>
               </figure>
             ))}
