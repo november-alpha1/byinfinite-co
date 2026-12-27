@@ -53,9 +53,8 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
           </div>
 
           <aside className="brief-sheet flex flex-col border border-line p-5 sm:p-8">
-            <div className="flex items-center justify-between gap-4 border-b border-line pb-4">
+            <div className="border-b border-line pb-4">
               <p className="text-[0.7rem] tracking-[0.24em] text-jade">LIVE BRIEF</p>
-              <p className="text-xs text-secondary">{scope.city}</p>
             </div>
             <h3 className="mt-6 font-display text-4xl leading-none text-inktext">{format.title}</h3>
             <p className="mt-4 text-sm leading-6 text-secondary">{format.line}</p>

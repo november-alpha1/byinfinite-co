@@ -264,6 +264,28 @@ export const programmes = [
     logoAlt: 'TEAMZ Summit 27',
     media: 'video',
     surface: 'dark',
+    sponsors: [
+      {
+        name: 'SpaceX',
+        logo: '/images/logos/spacex.svg',
+        className: 'h-3.5 sm:h-4',
+      },
+      {
+        name: 'Wonderful AI',
+        logo: '/images/logos/wonderful-ai.svg',
+        className: 'h-5 sm:h-6',
+      },
+      {
+        name: 'Minds by Animoca',
+        logo: '/images/logos/minds-by-animoca.svg',
+        className: 'h-8 sm:h-9',
+      },
+      {
+        name: 'Vercel',
+        logo: '/images/logos/vercel.svg',
+        className: 'h-4 sm:h-5',
+      },
+    ],
   },
   {
     id: 'taff',
@@ -332,7 +354,7 @@ export const programmes = [
     id: 'aco',
     name: 'Agentic Commerce Open',
     status: 'Upcoming · April 2027',
-    location: 'Tokyo, Japan.',
+    location: '',
     type: 'AI pickleball tournament.',
     summary:
       'A morning briefing on agentic commerce, followed by a curated pickleball tournament for founders, builders, and partners during TEAMZ AI Summit 2027 in Tokyo. Sponsored by Slash Vision Labs.',
@@ -361,9 +383,9 @@ export const programmes = [
 
 export const proofPhotos = [
   {
-    src: '/images/events/exec-dinner-crowd.jpg',
-    alt: 'Guests at a packed evening executive dinner',
-    caption: 'Packed evening executive dinner.',
+    src: '/images/events/curated-tech-panel.jpg',
+    alt: 'Panelists on stage in front of a packed audience under a circular ceiling',
+    caption: 'Curated tech panel and networking.',
   },
   {
     src: '/images/events/skyline-toast.jpg',
@@ -422,6 +444,12 @@ export const activations = [
     id: 'sff',
     name: 'Singapore FinTech Festival',
     logo: '/images/activations/sff-clean.png',
+    className: 'h-9 sm:h-10',
+  },
+  {
+    id: 'tokyoamericanclub',
+    name: 'Tokyo American Club',
+    logo: '/images/activations/tokyo-american-club.png',
     className: 'h-9 sm:h-10',
   },
 ] as const

@@ -62,7 +62,7 @@ export function Record() {
                   {programme.name}
                 </h3>
                 <p className="mt-3 text-sm text-mute">
-                  {programme.location} {programme.type}
+                  {[programme.location, programme.type].filter(Boolean).join(' ')}
                 </p>
                 <p className="mt-4 text-sm leading-7 text-soft">{programme.summary}</p>
 
@@ -87,7 +87,13 @@ export function Record() {
                 {'sponsors' in programme ? (
                   <div className="mt-auto border-t border-mint/15 pt-5">
                     <p className="text-[0.68rem] tracking-[0.16em] text-mute uppercase">Sponsors</p>
-                    <ul className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-3">
+                    <ul
+                      className={
+                        programme.id === 'teamz'
+                          ? 'mt-3 grid grid-cols-2 items-center gap-x-4 gap-y-4 sm:flex sm:flex-wrap sm:gap-x-6'
+                          : 'mt-3 flex flex-wrap items-center gap-x-5 gap-y-3'
+                      }
+                    >
                       {programme.sponsors.map((sponsor) => (
                         <li key={sponsor.name} className="flex items-center">
                           <img
