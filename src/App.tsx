@@ -9,14 +9,12 @@ import { ProofGallery } from './components/ProofGallery'
 import { Record } from './components/Record'
 import { ScopeBuilder } from './components/Scope'
 import { Studio } from './components/Studio'
-import { buildBrief, defaultScope, type Scope } from './data'
+import { defaultScope, type Scope } from './data'
 
 export default function App() {
   const [scope, setScope] = useState<Scope>(defaultScope)
-  const [carriedBrief, setCarriedBrief] = useState('')
 
-  function carryBrief() {
-    setCarriedBrief(buildBrief(scope))
+  function openInquiry() {
     document.getElementById('brief')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -34,10 +32,10 @@ export default function App() {
         <Studio />
         <ProofGallery />
         <MintBand />
-        <ScopeBuilder scope={scope} onChange={setScope} onCarry={carryBrief} />
+        <ScopeBuilder scope={scope} onChange={setScope} onCarry={openInquiry} />
         <Formats />
         <Record />
-        <Inquire key={carriedBrief || 'blank'} scope={scope} carriedBrief={carriedBrief} />
+        <Inquire />
       </main>
       <Footer />
     </div>

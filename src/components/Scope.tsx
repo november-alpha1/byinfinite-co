@@ -75,7 +75,7 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
               onClick={onCarry}
               className="mt-8 inline-flex h-12 items-center justify-center bg-jade px-5 text-sm font-medium text-white transition-colors hover:bg-jadehover"
             >
-              Carry this brief forward
+              Design your event
             </button>
           </aside>
         </div>
