@@ -152,6 +152,34 @@ export const formats = [
       'Typical Scale': '50 to 150 guests.',
     },
   },
+  {
+    id: 'Pickleball / Padel',
+    title: 'Pickleball / Padel',
+    line: 'A branded court session, held as pickleball or padel.',
+    runs: 'Court booking, guest list, match flow, hosting, and a short tech panel.',
+    holds: 'Time on court with the right people, plus a clear conversation around the session.',
+    fields: {
+      'Who It Is For': 'Founders, builders, and partners who want a hosted court session rather than a seated room.',
+      Format: 'A branded pickleball or padel tournament, with a short tech panel.',
+      'What We Run': 'Court booking, guest list, match flow, hosting, and a short tech panel.',
+      'What You Get': 'Time on court with the right people, plus a clear conversation around the session.',
+      'Typical Scale': '16 to 64 players.',
+    },
+  },
+  {
+    id: 'Golf',
+    title: 'Golf',
+    line: 'A hosted round, paced for conversation between shots.',
+    runs: 'Tee times, pairings, hosting, and guest flow on and off the course.',
+    holds: 'A hosted round with a deliberate list and time to talk.',
+    fields: {
+      'Who It Is For': 'Executives, founders, and partners who meet more easily over a round than across a table.',
+      Format: 'A hosted golf round, held as a half day or a full day.',
+      'What We Run': 'Tee times, pairings, hosting, and guest flow on and off the course.',
+      'What You Get': 'A hosted round with a deliberate list and time to talk.',
+      'Typical Scale': '8 to 32 players.',
+    },
+  },
 ] as const
 
 export const audiences = [
@@ -406,12 +434,22 @@ export const proofPhotos = [
   {
     src: '/images/events/activation-sauna.jpg',
     alt: 'Branded wellness sauna with a Glacier Drop mark on the glass',
-    caption: 'Branded wellness sauna activation.',
+    caption: 'Branded sauna and ice bath activation.',
+    slides: [
+      {
+        src: '/images/events/activation-sauna.jpg',
+        alt: 'Branded wellness sauna with a Glacier Drop mark on the glass',
+      },
+      {
+        src: '/images/events/activation-icebath.jpg',
+        alt: 'Branded ice bath installation with The Ice Shower signage',
+      },
+    ],
   },
   {
-    src: '/images/events/activation-icebath.jpg',
-    alt: 'Branded ice bath installation with The Ice Shower signage',
-    caption: 'Branded ice bath activation.',
+    src: '/images/events/pickleball-tokyo-tower.jpg',
+    alt: 'Branded pickleball tournament under Tokyo Tower',
+    caption: 'Branded pickleball or padel tournament with tech panel.',
   },
 ] as const
 
