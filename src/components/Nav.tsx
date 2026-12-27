@@ -87,7 +87,7 @@ export function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-display text-3xl leading-[1.08] font-semibold tracking-[-0.03em] text-paper"
+                className="font-display text-3xl leading-[1.1] font-medium tracking-[-0.025em] text-paper"
                 onClick={() => setOpen(false)}
               >
                 {link.label}

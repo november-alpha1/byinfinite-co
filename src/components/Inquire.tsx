@@ -8,7 +8,7 @@ export function Inquire() {
     <section id="brief" className="border-t border-line bg-cream">
       <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
         <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">BRIEF</p>
-        <h2 className="mt-4 text-balance font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext sm:text-6xl sm:leading-[1.06]">
+        <h2 className="mt-4 text-balance font-display text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext sm:text-6xl sm:leading-[1.1]">
           Design your event.
         </h2>
         <p className="mt-6 max-w-xl text-base leading-7 text-secondary">

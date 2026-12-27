@@ -43,7 +43,7 @@ export function Formats() {
         <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <div>
             <p className="font-sans text-[0.7rem] tracking-[0.28em] text-jade">PROGRAMME PILLARS</p>
-            <h2 className="mt-4 max-w-3xl text-balance font-display text-4xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext sm:text-6xl sm:leading-[1.06]">
+            <h2 className="mt-4 max-w-3xl text-balance font-display text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext sm:text-6xl sm:leading-[1.1]">
               Three pillars. The brief, in five fields.
             </h2>
           </div>
@@ -95,7 +95,7 @@ export function Formats() {
               />
               <div className="border-b border-line px-5 py-6 sm:px-6">
                 <p className="text-xs tracking-[0.18em] text-secondary">0{index + 1}</p>
-                <h3 className="mt-3 font-display text-3xl leading-[1.08] font-semibold tracking-[-0.03em] text-inktext">
+                <h3 className="mt-3 font-display text-3xl leading-[1.1] font-medium tracking-[-0.025em] text-inktext">
                   {pillar.name}
                 </h3>
                 <p className="mt-4 text-sm leading-6 text-secondary">{pillar.summary}</p>
