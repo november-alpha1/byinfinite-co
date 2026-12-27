@@ -385,10 +385,10 @@ export const programmes = [
     location: '',
     type: 'AI pickleball tournament.',
     summary:
-      'A morning briefing on agentic commerce, followed by a curated pickleball tournament for founders, builders, and partners during TEAMZ AI Summit 2027 in Tokyo. Sponsored by Slash Vision Labs.',
+      'A morning briefing on agentic commerce, followed by a curated pickleball tournament in Tokyo for founders, builders, and partners. Sponsored by Slash Vision Labs.',
     metrics: [
       { value: '2027', label: 'April, Tokyo' },
-      { value: 'TEAMZ', label: 'Summit week' },
+      { value: 'Open', label: 'Tournament' },
     ],
     href: 'https://luma.com/zb3zk5ad',
     linkLabel: 'Event page',
