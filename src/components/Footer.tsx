@@ -27,7 +27,6 @@ export function Footer() {
       <div className="mx-auto flex max-w-[1400px] flex-col gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-end md:justify-between">
         <div>
           <Logo className="h-7 w-auto" />
-          <p className="mt-4 font-sans text-sm text-mute">byinfinite.co</p>
         </div>
         <div className="flex flex-col gap-4 md:items-end">
           <div className="flex items-center gap-1">
