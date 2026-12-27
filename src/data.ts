@@ -406,12 +406,22 @@ export const proofPhotos = [
   {
     src: '/images/events/activation-sauna.jpg',
     alt: 'Branded wellness sauna with a Glacier Drop mark on the glass',
-    caption: 'Branded wellness sauna activation.',
+    caption: 'Branded sauna and ice bath activation.',
+    slides: [
+      {
+        src: '/images/events/activation-sauna.jpg',
+        alt: 'Branded wellness sauna with a Glacier Drop mark on the glass',
+      },
+      {
+        src: '/images/events/activation-icebath.jpg',
+        alt: 'Branded ice bath installation with The Ice Shower signage',
+      },
+    ],
   },
   {
-    src: '/images/events/activation-icebath.jpg',
-    alt: 'Branded ice bath installation with The Ice Shower signage',
-    caption: 'Branded ice bath activation.',
+    src: '/images/events/pickleball-tokyo-tower.jpg',
+    alt: 'Branded pickleball tournament under Tokyo Tower',
+    caption: 'Branded pickleball or padel tournament with tech panel.',
   },
 ] as const
 
