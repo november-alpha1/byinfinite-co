@@ -1,4 +1,4 @@
-import { audiences, buildBrief, cities, formatForScope, formats, pillarFields, scales, type Scope } from '../data'
+import { audiences, cities, formatForScope, formats, pillarFields, scales, type Scope } from '../data'
 
 type ScopeProps = {
   scope: Scope
@@ -8,7 +8,6 @@ type ScopeProps = {
 
 export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
   const format = formatForScope(scope)
-  const brief = buildBrief(scope)
 
   return (
     <section id="scope" className="border-t border-line bg-cream">
@@ -25,7 +24,7 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="mt-12 grid items-start gap-6 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="space-y-8 border border-line bg-white p-5 shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:p-8">
             <ChoiceGroup
               label="Format"
@@ -67,9 +66,6 @@ export function ScopeBuilder({ scope, onChange, onCarry }: ScopeProps) {
                 <BriefRow key={label} label={label} value={format.fields[label]} />
               ))}
             </dl>
-            <pre className="mt-8 overflow-x-auto whitespace-pre-wrap border-t border-line pt-5 font-sans text-xs leading-5 text-secondary">
-              {brief}
-            </pre>
             <button
               type="button"
               onClick={onCarry}
