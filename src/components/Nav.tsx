@@ -91,7 +91,7 @@ export function Nav() {
             </a>
           ))}
           <a
-            href="#scope"
+            href="#brief"
             className="inline-flex h-10 items-center rounded-full bg-mint px-4 text-[0.8rem] font-medium tracking-[0.04em] text-ink transition-colors hover:bg-paper"
           >
             Design a Room
@@ -102,7 +102,7 @@ export function Nav() {
         <div className="flex shrink-0 items-center gap-1 lg:hidden">
           <SocialLinks />
           <a
-            href="#scope"
+            href="#brief"
             className="inline-flex h-9 shrink-0 items-center whitespace-nowrap rounded-full bg-mint px-2.5 text-xs font-medium text-ink sm:px-3"
           >
             Design a Room

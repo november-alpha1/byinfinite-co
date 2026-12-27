@@ -46,7 +46,7 @@ function HeroCopy() {
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
           <a
-            href="#scope"
+            href="#brief"
             className="inline-flex h-12 items-center justify-center bg-mint px-6 text-sm font-medium text-ink transition-colors hover:bg-paper"
           >
             Design the room

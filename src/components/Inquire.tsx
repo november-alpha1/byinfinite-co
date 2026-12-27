@@ -1,201 +1,40 @@
-import { useState, type FormEvent } from 'react'
-import { type Scope } from '../data'
+const typeformUrl = 'https://form.typeform.com/to/xlKujmCf'
+const typeformEmbedUrl =
+  'https://form.typeform.com/to/xlKujmCf?typeform-embed-id=infinite&typeform-embed=embed-widget&embed-hide-headers=true&embed-hide-footer=true&embed-opacity=100'
 
-type FormState = {
-  name: string
-  email: string
-  company: string
-  brief: string
-}
-
-type FormErrors = Partial<Record<keyof FormState, string>>
-
-const emptyForm: FormState = {
-  name: '',
-  email: '',
-  company: '',
-  brief: '',
-}
-
-function isEmail(value: string) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
-}
-
-function validate(form: FormState): FormErrors {
-  const errors: FormErrors = {}
-  if (!form.name.trim()) errors.name = 'Please enter your name.'
-  if (!form.email.trim()) errors.email = 'Please enter a work email.'
-  else if (!isEmail(form.email.trim())) errors.email = 'Please enter a valid work email.'
-  if (!form.company.trim()) errors.company = 'Please enter your company.'
-  if (!form.brief.trim()) errors.brief = 'Please add a short brief.'
-  else if (form.brief.trim().length < 20) errors.brief = 'Please add a little more detail, at least 20 characters.'
-  return errors
-}
-
-function buildBriefText(form: FormState) {
-  return [
-    `Name: ${form.name.trim()}`,
-    `Work email: ${form.email.trim()}`,
-    `Company: ${form.company.trim()}`,
-    '',
-    form.brief.trim(),
-  ].join('\n')
-}
-
-type InquireProps = {
-  scope: Scope
-  carriedBrief: string
-}
-
-export function Inquire({ carriedBrief }: InquireProps) {
-  const [form, setForm] = useState<FormState>(() =>
-    carriedBrief ? { ...emptyForm, brief: carriedBrief } : emptyForm,
-  )
-  const [errors, setErrors] = useState<FormErrors>({})
-  const [submitted, setSubmitted] = useState(false)
-  const [copied, setCopied] = useState(false)
-
-  function update<K extends keyof FormState>(key: K, value: FormState[K]) {
-    setForm((current) => ({ ...current, [key]: value }))
-    setErrors((current) => ({ ...current, [key]: undefined }))
-  }
-
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    const nextErrors = validate(form)
-    setErrors(nextErrors)
-    if (Object.keys(nextErrors).length > 0) {
-      const first = Object.keys(nextErrors)[0]
-      document.getElementById(first === 'brief' ? 'brief-notes' : first)?.focus()
-      return
-    }
-    setCopied(false)
-    setSubmitted(true)
-  }
-
-  async function copyBrief() {
-    try {
-      await navigator.clipboard.writeText(buildBriefText(form))
-      setCopied(true)
-    } catch {
-      setCopied(false)
-    }
-  }
-
+export function Inquire() {
   return (
     <section id="brief" className="border-t border-line bg-cream">
-      <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[0.85fr_1.15fr]">
-        <div>
-          <p className="text-[0.7rem] tracking-[0.28em] text-jade">BRIEF</p>
-          <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-inktext sm:text-6xl">
-            Have a room in mind?
-          </h2>
-          <p className="mt-6 max-w-md text-base leading-7 text-secondary">
-            Tell us who you want in the room and what you want them to walk away with. We handle curation, programming, production, and follow-up across Asia Pacific.
-          </p>
+      <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 sm:py-28">
+        <p className="text-[0.7rem] tracking-[0.28em] text-jade">BRIEF</p>
+        <h2 className="mt-4 font-display text-4xl leading-[0.95] tracking-[-0.03em] text-inktext sm:text-6xl">
+          Design your event.
+        </h2>
+        <p className="mt-6 max-w-xl text-base leading-7 text-secondary">
+          Three quick steps. We follow up within 24 hours.
+        </p>
+
+        <div className="mt-10 overflow-hidden border border-white/10 bg-[#0A0A0A] shadow-[0_18px_40px_rgba(18,20,23,0.12)]">
+          <iframe
+            title="Infinite event inquiry"
+            src={typeformEmbedUrl}
+            className="block h-[780px] w-full border-0 bg-[#0A0A0A] sm:h-[640px]"
+            allow="camera; microphone; autoplay; encrypted-media; fullscreen"
+          />
         </div>
 
-        <div className="border border-line bg-white p-5 shadow-[0_18px_40px_rgba(18,20,23,0.06)] sm:p-8">
-          {submitted ? (
-            <div className="flex min-h-[26rem] flex-col justify-center">
-              <p className="text-[0.7rem] tracking-[0.24em] text-jade">BRIEF READY</p>
-              <h3 className="mt-4 font-display text-4xl text-inktext">Your brief is ready to send.</h3>
-              <p className="mt-4 max-w-lg text-sm leading-7 text-secondary">
-                This page does not store submissions. Copy the prepared brief to keep it.
-              </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <button
-                  type="button"
-                  className="inline-flex h-12 items-center justify-center bg-jade px-6 text-sm font-medium text-white hover:bg-jadehover"
-                  onClick={() => {
-                    void copyBrief()
-                  }}
-                >
-                  {copied ? 'Brief copied' : 'Copy brief'}
-                </button>
-                <button
-                  type="button"
-                  className="inline-flex h-12 items-center justify-center border border-line px-6 text-sm text-inktext hover:border-jade hover:text-jade"
-                  onClick={() => {
-                    setSubmitted(false)
-                    setCopied(false)
-                    setForm(emptyForm)
-                    setErrors({})
-                  }}
-                >
-                  Write another brief
-                </button>
-              </div>
-            </div>
-          ) : (
-            <form className="space-y-5" onSubmit={onSubmit} noValidate>
-              <Field id="name" label="Name" value={form.name} error={errors.name} autoComplete="name" onChange={(value) => update('name', value)} />
-              <Field id="email" label="Work email" type="email" value={form.email} error={errors.email} autoComplete="email" onChange={(value) => update('email', value)} />
-              <Field id="company" label="Company" value={form.company} error={errors.company} autoComplete="organization" onChange={(value) => update('company', value)} />
-              <div>
-                <label htmlFor="brief-notes" className="block text-sm text-secondary">
-                  Brief and audience notes
-                </label>
-                <textarea
-                  id="brief-notes"
-                  name="brief"
-                  rows={8}
-                  value={form.brief}
-                  onChange={(event) => update('brief', event.target.value)}
-                  aria-invalid={Boolean(errors.brief)}
-                  aria-describedby={errors.brief ? 'brief-error' : undefined}
-                  className="mt-2 w-full border border-line bg-cream px-4 py-3 text-sm leading-6 text-inktext outline-none focus:border-jade"
-                />
-                {errors.brief ? (
-                  <p id="brief-error" className="mt-2 text-sm text-[#9f3d32]">
-                    {errors.brief}
-                  </p>
-                ) : null}
-              </div>
-              <button type="submit" className="inline-flex h-12 items-center bg-jade px-6 text-sm font-medium text-white hover:bg-jadehover">
-                Prepare brief
-              </button>
-            </form>
-          )}
-        </div>
+        <p className="mt-5 text-sm text-secondary">
+          Prefer full screen?{' '}
+          <a
+            href={typeformUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-jade underline decoration-jade/30 underline-offset-4 transition-colors hover:text-jadehover"
+          >
+            Open the 3-step form
+          </a>
+        </p>
       </div>
     </section>
   )
 }
-
-type FieldProps = {
-  id: keyof FormState
-  label: string
-  value: string
-  error?: string
-  type?: string
-  autoComplete?: string
-  onChange: (value: string) => void
-}
-
-function Field({ id, label, value, error, type = 'text', autoComplete, onChange }: FieldProps) {
-  return (
-    <div>
-      <label htmlFor={id} className="block text-sm text-secondary">
-        {label}
-      </label>
-      <input
-        id={id}
-        name={id}
-        type={type}
-        value={value}
-        autoComplete={autoComplete}
-        onChange={(event) => onChange(event.target.value)}
-        aria-invalid={Boolean(error)}
-        aria-describedby={error ? `${id}-error` : undefined}
-        className="mt-2 h-12 w-full border border-line bg-cream px-4 text-sm text-inktext outline-none focus:border-jade"
-      />
-      {error ? (
-        <p id={`${id}-error`} className="mt-2 text-sm text-[#9f3d32]">
-          {error}
-        </p>
-      ) : null}
-    </div>
-  )
-}
-
