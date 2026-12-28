@@ -44,7 +44,7 @@ export function Footer() {
             ))}
           </div>
           <p className="max-w-md font-sans text-sm leading-6 text-mute md:text-right">
-            © 2026 AI Events by Infinite. Operated by November Alpha PTE. LTD. - Singapore HQ 🇸🇬
+            © 2026 AI Events by Infinite - Singapore HQ 🇸🇬
           </p>
         </div>
       </div>
