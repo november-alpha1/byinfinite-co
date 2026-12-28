@@ -1,6 +1,6 @@
 # Infinite
 
-Marketing site for Infinite (`byinfinite.co`), an Asia Pacific event studio operated by November Alpha Pte. Ltd. (Singapore).
+Marketing site for Infinite (`byinfinite.co`), an Asia Pacific event studio based in Singapore.
 
 ## Stack
 
